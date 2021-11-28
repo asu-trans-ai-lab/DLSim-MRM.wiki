@@ -1,5 +1,5 @@
 Welcome to the DLSim wiki!
-#1. High-level introduction
+###  High-level introduction
 ## Input file
 Data files
 node.csv

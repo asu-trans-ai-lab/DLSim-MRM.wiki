@@ -4,7 +4,7 @@ This is a repository for community development of the DLSIM package.
 
 Tutorials - Learning oriented
 
-* [Getting Started]()
+* [[Getting Started]]()
 * [Tutorials](https://github.com/asu-trans-ai-lab/DLSim/wiki/Tutorials)
 
 [DLSIM-Theory](https://github.com/asu-trans-ai-lab/DLSim/wiki/DLSIM-Theory)

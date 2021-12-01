@@ -53,7 +53,7 @@ In NeXTA, there is one column called “capacity_adjustment_factor” in input_l
 
 [[https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/wiki_Fig_2.jpg]]
 
-### Traffic flow model
+### C: Traffic flow model
 
 In DTALite, four traffic flow models are applied for traffic state calculation.
 

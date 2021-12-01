@@ -113,30 +113,28 @@ In addition to coefficient for different link types, the parameters of generaliz
 In NeXTA, the value of time is defined in input_VOT.csv, and the operation unit cost is defined in input_pricing_type.csv.
 Based on the given toll values in Scenario_Link_Based_Toll.csv, the parameters, such as, VOT and operation unit cost for different demand type, can be calibrated so as to match with observed data. 
 
+# 5. Network and Model Error Checking
+### G: Basic information checking
+In NeXTA, users can check “File loading status” for those basic information in Figure 5.
 
-#  High-level introduction
-## Data files 
-### Input file
-Data files
-node.csv
-link.csv
-demand and setings.csv
-video about the use of QGIS for visualizing network file Rachel's video link.
-### output
-link_performance.csv 
+[[https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/wiki_Fig_7.jpg]]
 
-TD_link_performance.csv
+Figure 5 File Loading Status
+Also, users can check input_node.csv, input_link.csv, input_zone.csv, input_activity_location.csv, output_summary.csv (one-shot simulation) to check those information in case there are some basic errors.
 
-path.csv
+### H: Sensor count/speed
+After trying to run several iterations for simulation, users can utilize sensor data (count/speed/occupancy) to compare it with the simulated results.
+Usually, users can choose some specific main corridors/paths to check whether or not there are obvious errors. If so, it is necessary to recheck those basic information and the base model.
 
-agent.csv
+# 6. Time-dependent OD Matrix Estimation 
+### I: ODME
 
-trajectory.csv
+Through the above iterative calibration and checking on factors from A to H, the difference between observed data and simulated data maybe still cannot be ideally solved, so one approach to obtaining the balance between observed data and prior seed matrix is designed, that it, OD matrix estimation.
 
-#  Visualization of NeXTA
+In DTALite, the detailed methodology and operation process about OD demand estimation can be found at the link [https://docs.google.com/document/d/1hlOgTN4C8zEVzdEMp0VBIb1DteqJoD4\_ewct\_qbfnnU/edit](https://docs.google.com/document/d/1hlOgTN4C8zEVzdEMp0VBIb1DteqJoD4_ewct_qbfnnU/edit).
 
+# 7. Validation on the Calibrated Model 
+After the above calibration, what needs to do is to validate the calibrated model.
+The method is to apply those unused data into this calibrated model and compare the new simulated data with observed data.
+A good match result can enhance the confidence of this calibrated model; whereas, a bad result means that a recalibration may need to be scheduled.
 
-
-***
-
-***

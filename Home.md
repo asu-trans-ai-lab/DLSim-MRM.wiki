@@ -67,7 +67,7 @@ In DTALite, four traffic flow models are applied for traffic state calculation.
 | **Newell&#39;s simplified KW model** | Yes(its inflow capacity is equal to its outflow capacity under free-flow traffic state for each lane) | Yes | Yes, applied on freeway only |
 
 For detailed illustration about link capacity considered by different traffic flow models, please refer to the DTALite white paper ([https://docs.google.com/file/d/0B7B\_ItZxmow6TkNxRVA3Nk1kMVk/edit](https://docs.google.com/file/d/0B7B_ItZxmow6TkNxRVA3Nk1kMVk/edit)).
-
+# 3. Supply Side
 ### D: Jam density K**** jam
 
 Since jam density is a key parameter for spatial queue model and Newell&#39;s KW model, it needs to calibrate this value for the base traffic flow model.

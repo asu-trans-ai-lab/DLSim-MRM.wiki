@@ -1,7 +1,5 @@
 **Streamlined modeling process**
 
-**Streamlined modeling process**
-
 | Steps                                         | Basic data element                                                                               | Checklist of input and output, data flow (GMNS)  | Process and tools                                                                                                 | Optimization and simulation algorithm                                                                                     |
 |-----------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
 | 1.Network importing                             | Openstreetmap, survey data, population, census data,                                             | Osm file-\> node, link,                          | Osm2gmns                                                                                                          |                                                                                                                           |

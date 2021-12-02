@@ -258,3 +258,22 @@ The related files used in DTALite are listed below.
 * node.csv
    
    Table 3.2 node.csv
+
+| node_id | zone_id | x_coord | y_coord |
+| --- | --- | --- | --- |
+| 1 | 1 | 0.017882 | -0.12518 |
+| 2 | 2 | 40.25393 | 0.053648 |
+| 3 |  | 19.77825 | 14.80687 |
+| 4 |  | 19.68884 | -9.69242 |
+
+* link.csv
+
+   Table 3.3 link.csv
+
+|  |  |  |   |  |  |  |
+|  |  |  |   |  |  |  |
+|  |  |  |   |  |  |  |
+|  |  |  |   |  |  |  |
+|  |  |  |   |  |  |  |
+|  |  |  |   |  |  |  |
+|  |  |  |   |  |  |  |

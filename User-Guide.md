@@ -272,8 +272,12 @@ The related files used in DTALite are listed below.
 
 | link_id | from_node_id | to_node_id | facility_type  | dir_flag |length  | lanes |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |   |  |  |  |
-|  |  |  |   |  |  |  |
-|  |  |  |   |  |  |  |
-|  |  |  |   |  |  |  |
-|  |  |  |   |  |  |  |
+| 1003 | 1 | 3 | Freeway | 1 | 10 | 1 |
+| 3002 | 3 | 2 | Freeway | 1 | 10 | 1 |
+| 1004 | 1 | 4 | Arterial | 1 | 15 | 1 |
+| 4002 | 4 | 2 | Arterial | 1 | 15 | 1 |
+| **capacity**| **free_speed** | **link_type** | **VDF_fftt1**  | **VDF_cap1** | **VDF_alpha1** | **VDF_beta1** |
+| 4000| 60 | 1 | 20| 4000 | 0.15 | 4 |
+| 4000 | 60 | 1 | 0 | 4000 | 0.15 | 4 |
+| 3000 | 60 | 2 | 30 | 3000 | 0.15 | 4 |
+| 3000 | 60 | 2 | 30 | 3000 | 0.15 | 4 |

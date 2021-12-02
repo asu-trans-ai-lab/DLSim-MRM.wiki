@@ -408,11 +408,11 @@ File 1b: link.csv
 |  | agent_type | Abbreviation of the agent type (type, string)	 | p |
 |  | name | Full name of the agent type	 | Passengers or vehicles |
 |  | VOT | Value of time for the agent	 | 10 |
-|  | PCE | Passenger Car Equivalent (PCE) of the agent	|
-1||  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  | PCE | Passenger Car Equivalent (PCE) of the agent | 1 |
+| link_type | time_period | Demand period identification number (type: integer)	 | 0600_1200 |
+| demand_period | demand_period_id | Demand period identification number (type: integer) | 1|
+|  | demand_period | Name of the demand period (type: string)	 | AM  |
+|  | time_period | Time period expressed by HHMM_HHMM | 0600_1200 |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |

@@ -285,6 +285,7 @@ The related files used in DTALite are listed below.
 * demand.csv
 
    Table 3.6 demand.csv
+
 | o_zone_id | d_zone_id | volume |
 | --- | --- | --- |
 | 1 | 2 | 7000 |
@@ -311,3 +312,37 @@ Table 3.10 agent.csv
 |  | **node_sequence** | **link_sequence** | **time_sequence** |  |  |
 |  | 1;3;2; | 1003;3002; | 0730:00;0800:19;0800:19; |  |  |
 |  | 1;4;2; | 1004;4002; | 0800:19;0830:38;0830:38 |  |  |
+
+The volume in this file represents path volume, and the path is further represented in node_sequence.
+
+For the above example (Table 3.10), when the assignment reaches equilibrium, there are two paths to choose. For path id 0, the origin zone id is 1 and destination zone id is 2, and the node sequence of this path is 1, and travel time on this path is 30.3224 minutes, and distance of this path is 20.
+
+Table 3.11 link_performance.csv
+
+| link_id | from_node_id | to_node_id | time_period | volume | travel_time | speed | VOC | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1003 | 1 | 3 | 0700_0800 | 5447.848 | 30.322 | 39.575 | 1.362 | period-based |
+| 3002 | 3 | 2 | 0700_0800 | 5447.848 | 0 | 0 | 1.362 | period-based |
+| 1004 | 1 | 4 | 0700_0800 | 1552.149 | 30.322 | 59.362 | 0.517 | period-based |
+| 4002 | 4 | 2 | 0700_0800 | 1552.149 | 0 | 0 | 0.517 | period-based |
+From link_performance.csv, users are able to obtain the link volume, link travel_time, speed and VOC. For the above example (Table 3.11), the first link id is 1003, and the from-node of this link is 1, and the end-node of this link is 3. From 7:00 to 8:00, the volume on this link is 5447.848, and the travel time during this period is 30.322 (min), and the speed is 39.575 mile per hour, and the volume over capacity (VOC) is 1.362.
+
+（3）Visualize the output in NEXTA
+
+Open NEXTA, import the network, chose the time period that you set in demand_period.csv, and click volume, you can see the assignment outcome in Figure 3.3.
+
+
+
+Figure 3.3 Link volume visualization
+
+# 4. Detailed data structure descriptions
+
+## 4.1 Input for network data
+
+* The specific files for physical layer are node.csv and link.csv.
+
+* Nodes in the physical network represent points of demand, including node_id, zone_id, and coordinates with an arbitrary coordinate system.
+
+* A link is defined using upstream node and downstream node ids, with essential attributes such as length, free_speed, lanes, capacity, link_type, and coefficients of Volume Delay Function, typically required for static traffic assignment and mesoscopic traffic assignment.
+
+File 1a: node.csv

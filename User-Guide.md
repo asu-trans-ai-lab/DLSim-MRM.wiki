@@ -270,8 +270,8 @@ The related files used in DTALite are listed below.
 
    Table 3.3 link.csv
 
-|  |  |  |   |  |  |  |
-|  |  |  |   |  |  |  |
+| link_id | from_node_id | to_node_id | facility_type  | dir_flag |length  | lanes |
+| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |   |  |  |  |
 |  |  |  |   |  |  |  |
 |  |  |  |   |  |  |  |

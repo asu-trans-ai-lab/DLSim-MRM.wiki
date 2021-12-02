@@ -454,3 +454,23 @@ File 1b: link.csv
 | speed | Average travel speed on the link | 38 |
 | VOC | Volume /capacity ratio | 0.4 |
 | notes |Some explanatory text | period-based |
+
+**File 5b: agent.csv**
+| Field Name | Description | Sample Value |
+| --- | --- | --- |
+|  agent_id|  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |

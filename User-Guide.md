@@ -18,11 +18,9 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 [1.3. 5 steps of performing traffic analysis using CSV files 6](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#5-steps-of-performing-traffic-analysis-using-CSV-files)
 
-[2. Getting Started from NeXTA graphical user interface and running DLSIM 7](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#Getting-Started- from-NeXTA-graphical-user-interface-and-running-DLSIM 7)
+[2. Getting Started from NeXTA graphical user interface and running DLSIM 7](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#Getting-Started-from-NeXTA-graphical-user-interface-and-running-DLSIM)
 
-[1. Introduction 1](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#Introduction)
-
-
+[Step 1: Download and locate the project folder, check CSV network files. 7](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#Step-1-Download-and-locate-the-project-folder-check-CSV-network-files)
 
 
 
@@ -30,7 +28,9 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 
 
-Step 1: Download and locate the project folder, check CSV network files. 7
+
+
+
 
 Step 2: Visualize and validate network in NeXTA using shortest path finding 8
 

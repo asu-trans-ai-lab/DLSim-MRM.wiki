@@ -10,11 +10,11 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 [DLSIM Users Guide](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide)
 
-[1. Introduction 1](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#Introduction)
+[1. Introduction 1](#Introduction)
 
-[1.1. Motivation 2](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#1.1-Motivation)
+[1.1. Motivation 2](#1.1-Motivation)
 
-[1.2 System Architecture 4](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#1.2-System-Architecture)
+[1.2 System Architecture 4](#1.2-System-Architecture)
 
 [1.3. 5 steps of performing traffic analysis using CSV files 6](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#5-steps-of-performing-traffic-analysis-using-CSV-files)
 
@@ -61,4 +61,4 @@ Appendix: From mathematical modeling to network-based assignment and simulation 
 
 ## 1.1. Motivation
 
-## 1.2. ## System Architecture
+## 1.2. System Architecture

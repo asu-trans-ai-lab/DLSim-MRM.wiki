@@ -432,9 +432,25 @@ File 1b: link.csv
 | Field Name | Description | Sample Values |
 | --- | --- | --- |
 | name | Optional name of the arc | vehicle arc |
-| from_node_id | Upstream node number of the link, must already defined in node.csv | 1| 
-| to_node_id | Downstream node number of the link, must already defined in node.csv | 3|
-| time_window |Time period when the link is open for service | 0800_0900|
-| time_interval | Time interval of each vehicle on the link | 10|
-| travel_time_delta | Free flow travel time on the link	 | 25|
-| capacity | Capacity for the services during this time period | 1000|
+| from_node_id | Upstream node number of the link, must already defined in node.csv | 1 | 
+| to_node_id | Downstream node number of the link, must already defined in node.csv | 3 |
+| time_window |Time period when the link is open for service | 0800_0900 |
+| time_interval | Time interval of each vehicle on the link | 10 |
+| travel_time_delta | Free flow travel time on the link	 | 25 |
+| capacity | Capacity for the services during this time period | 1000 |
+
+## 4.5 Output file
+
+**File 5a: link_performance.csv**
+
+| Field Name | Description | Sample Values |
+| --- | --- | --- |
+|  löink_id|  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |

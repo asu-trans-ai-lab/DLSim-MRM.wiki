@@ -159,3 +159,57 @@ Step 4: **[Check output files in Excel]** After the completion of DLSIM, users c
 Step 5: **[Visualize output files in NeXTA]** For static traffic assignment, NeXTA is able to display view link travel time, speed and volume, as well as path display in the agent dialog. For dynamic assignment and simulation, one can use NeXTA to view time-dependent queue and density.
 
 # Getting Started from NeXTA graphical user interface and running DTALite
+
+## Step 1: Download and locate the project folder, check CSV network files.
+
+Locate the project folder of “6_Tempe ASU network”.
+
+Check input files in Excel
+
+node.csv
+
+link.csv
+
+## Step 2: Visualize and validate network in NeXTA using shortest path finding
+
+First, select the node layer in the left-hand-side GIS panel, we can use the mouse to select node 44, and node 86. Alternatively, one can use a keyboard shortcut of Control+f to search those nodes.
+
+Go the path GIS layer, right click to check and confirm if this path is connected.
+
+Alternatively, one can use a keyboard shortcut of Control+f to specify the origin and destination for the path.
+
+## Step 3. Run DLSIM as a Windows console application from File Explorer
+
+The user now can check output files in Excel for the following two files:
+
+link performance.csv
+
+agent.csv
+
+All DLSIM data files are in CSV format. The files for node, link and zone layers have geometric fields for importing from and exporting to GIS software.
+
+# Toy Examples for Computing Static User Equilibrium
+
+## 3.1 Two-corridor example
+
+This example uses a simple case with a single origin-to-destination pair and two paths p=1 for the primary path, p=2 for the alternative path, see in Figure 3.1 As each path has two links, path 1 has a free-flow travel time of 20 minutes, and path 2 has a free-flow travel time of 30 minutes.
+
+Figure 3.1 illustrative example of two-corridor network
+
+For a given OD demand of 7,000 on this network, we can use the User Equilibrium method to perform traffic assignment. A graphic-based solution process can be described by Figure 3.2. As the path flow changes, the travel time on the two paths reaches the same equilibrium point, which satisfied the requirement of User Equilibrium. User equilibrium solution is reached when the freeway flow is 5400, and arterial flow as 7000-5400=1600, and this leads to the same travel time of 30 min on both routes.
+
+Figure 3.2 illustration of Equilibrium with X axis as freeway path flow.
+
+The detailed parameters are in Table 3.1.
+
+Table 3.1 parameters
+
+|Parameters|Value|
+| --- | --- |
+|Freeway flow travel time (min): Freeway:|20|
+|Freeway flow travel time (min): Arterial:|30|
+|Capacity (vehicles / hour): Freeway:|4000|
+|Capacity (vehicles / hour):Arterial:|3000|
+|Demand|7000|
+|BPR alpha|0.15|
+|BPR beta|4|

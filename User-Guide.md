@@ -399,3 +399,22 @@ File 1b: link.csv
 
 **File 3: settings.csv**
 
+| Section Name | Field Name | Description | Sample Values |
+| --- | --- | --- | --- |
+| assignment | assignment_mode | Assignment_mode can be ue, dta or odme | 1 |
+|  | number_of_iterations |  | 40 |
+|  | column_updating_iterations |  | 40 |
+| agent_type | agent_type_id | Agent type identification number (type: integer)	 | 1 |
+|  | agent_type | Abbreviation of the agent type (type, string)	 | p |
+|  | name | Full name of the agent type	 | Passengers or vehicles |
+|  | VOT | Value of time for the agent	 | 10 |
+|  | PCE | Passenger Car Equivalent (PCE) of the agent	|
+1||  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |

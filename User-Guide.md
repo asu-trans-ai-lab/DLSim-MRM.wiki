@@ -49,6 +49,8 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 ## Introduction
 
+## 1.1. Motivation
+
 Motivated by a wide range of transportation network analysis needs, static traffic assignment (STA) and dynamic traffic assignment (DTA) models have been increasingly recognized as a set of important tools for assessing operational performances of those applications at different spatial resolutions (e.g., network, corridor and individual segment levels) and across various analysis temporal regimes (e.g., peak hours, entire day and second-by-second). The mathematical modeling and related volume-delay functions are described in Appendix.
 
 The advances of STA and DTA are built upon the capabilities of integrated flow assignment and simulation models in describing the formation, propagation, and dissipation of traffic congestion in a transportation network.
@@ -87,18 +89,55 @@ The development goal of DTALite aims to provide an integrated open-source packag
 
 * provide a free education tool for students to understand the complex decision-making process in transportation planning and optimization processes.
 
-1. parallel computing on shared memory multi-core computer
+1. **parallel computing on shared memory multi-core computer**
 
    Emerging multi-core computer processor techniques are offering unprecedented available parallel computing power, on most of laptops and desktops currently available in the market. To exploit this paradigm change in computing, we will require a new software architecture and algorithm design so as to facilitate the most efficient use of emergent parallel hardware.
 
-2. Integrated signal timing optimization (to be added)
+2. **Integrated signal timing optimization (to be added)**
 
-3. Integrated OD demand estimation through path flow estimator (to be added)
+3. **Integrated OD demand estimation through path flow estimator (to be added)**
 
    The latest software release can be downloaded at our Github website. The source code can be downloaded at https://github.com/asu-trans-ai-lab/DLSIM. Table 1 illustrates the contents of different folders at Github https://github.com/asu-trans-ai-lab/DLSIM.
 
 Table 1. contents of folders at Github.
 
-## 1.1. Motivation
+| Github Folder Name| Contents|
+| --- | --- |
+| Src| source code of DLSIM|
+| test | a simple working dataset for console application DLSIMand visualizer of NeXTA. |
+|Doc|user’s guide and other documentations for DTALite|
+|Data|sample datasets for DLSIM: 1. two_corridor 2. Braess’s_paradox 3. three_corridor 4. Sious_Falls 5. Chicago_sketch 6. Tempe ASU network|
 
 ## 1.2. System Architecture
+
+The software architecture of DTALite aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
+
+Figure 1.1 Software System Architecture
+
+The components and different modules in the system are listed as following:
+
+**a. Network Data** includes two essential files, node.csv and link.csv for the macroccopic network representation.
+
+**b. OD Demand Meta Database** includes the setting.csv as the configuration file that describes information such as agent type, demand period, demand file list, which help users to represent the OD demand information for different user types at specific demand periods.
+
+**c. Traffic Assignment Module **includes the key steps of the assignment, including the BPR Volume Delay Function, Shortest Path Tree Generation, and Flow Assignment, which generates the path flow and link flow according to the UE principle.
+
+**d. NEXTA:** Visualization Interface Module is able to visualize the network and the output of traffic assignment, including Static Link Performance and Agent Trajectory.
+
+**e. Space-Time Simulation Module** utilizes the path flow output of Traffic Assignment Module to perform Space-Time Simulation, while the underlying traffic flow models in the Space-Time Simulation Module are Point Queue (PQ) and Spatial Queue (SQ). A simplified kinematic wave (KW) model can be also used in an advanced mode, similar to DTALite.
+
+**f. Capacity Management** aims to manage the static and time-dependent link capacity input for Space-Time Simulation, such as signal timing plans and multi-modal service plans.
+
+**g. Simulation Output Module** covers the output file of Space-Time Simulation Module, including Dynamic Link Performance and Agent Trajectory in terms of link_performance.csv and agent.csv, which can be visualized in NeXTA.
+
+Regarding parameters in settings.csv, Table 2 illustrates the differences between two key steps of Static Traffic Assignment and DTA + space-time simulation.
+
+Table 2. The differences between Static Traffic Assignment and DTA+ space-time simulation
+
+|  | Static Traffic Assignment| Dynamic Traffic Assignment + space-time simulation|
+| --- | --- | --- |
+|Assignment_mode in settings.csv|UE|DTA|
+|Travel time evaluation|BPR function with volume/capacity ratio (soft capacity constraints)|Space-time network based simulation with tight capacity constraints|
+|Demand input|OD demand|OD demand or agent based|
+|Output (1): link performance|Static Link performance VOC, volume, delay|Dynamic Link performance Queue, delay at time t|
+|Output (2): path/agent data|Path flow for OD and k-paths, based on path pool based gradient projection methods|Individual agent trajectory with path sequence and time sequence|

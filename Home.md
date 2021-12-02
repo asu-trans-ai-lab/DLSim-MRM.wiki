@@ -11,6 +11,7 @@ Tutorials - Learning oriented
 How-to Guide - Problem oriented
 
 * [DLSIM-Theory](https://github.com/asu-trans-ai-lab/DLSim/wiki/DLSIM-Theory)
+* [User Guide](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide)
 * [Traffic-Signal-Timing-Modeling](https://github.com/asu-trans-ai-lab/DLSim/wiki/Traffic-Signal-Timing-Modeling)
 * [[Tips & Tricks]]
 * [[Frequently Asked Questions]]

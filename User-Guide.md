@@ -69,7 +69,7 @@ The advances of STA and DTA are built upon the capabilities of integrated flow a
 
 * The underlying modeling approaches are not transparent (35%)
 
-The development goal of DTALite aims to provide an integrated open-source package for strategic traffic analysis that includes both static traffic assignment and dynamic traffic simulation to reflect the impact of road capacity constraints. The underlying volume-delay models include BPR functions and its extension of BPR-X. Three traffic stream models, namely, point queue model, spatial queue model and simplified kinematic wave models, are embedded in the mesoscopic simulator to describe queueing behavior at bottlenecks with tight capacity constraints.
+The development goal of DLSIM aims to provide an integrated open-source package for strategic traffic analysis that includes both static traffic assignment and dynamic traffic simulation to reflect the impact of road capacity constraints. The underlying volume-delay models include BPR functions and its extension of BPR-X. Three traffic stream models, namely, point queue model, spatial queue model and simplified kinematic wave models, are embedded in the mesoscopic simulator to describe queueing behavior at bottlenecks with tight capacity constraints.
 
 1. **Adopting open network standard of GMNS**
    
@@ -81,7 +81,7 @@ The development goal of DTALite aims to provide an integrated open-source packag
 
 2. **Integrated graphic user interface and analysis package**
 
-   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DTALite + NeXTA aims to
+   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DLSIM + NeXTA aims to
 
 * provide an open-source code base to enable transportation researchers and software developers to expand its range of Strategic Traffic Assignment capabilities to various traffic management analysis applications.
 
@@ -105,12 +105,12 @@ Table 1. contents of folders at Github.
 | --- | --- |
 | Src| source code of DLSIM|
 | test | a simple working dataset for console application DLSIMand visualizer of NeXTA. |
-|Doc|user’s guide and other documentations for DTALite|
+|Doc|user’s guide and other documentations for DLSIM|
 |Data|sample datasets for DLSIM: 1. two_corridor 2. Braess’s_paradox 3. three_corridor 4. Sious_Falls 5. Chicago_sketch 6. Tempe ASU network|
 
 ## 1.2. System Architecture
 
-The software architecture of DTALite aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
+The software architecture of DLSIM aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
 
 Figure 1.1 Software System Architecture
 
@@ -124,7 +124,7 @@ The components and different modules in the system are listed as following:
 
 **d. NEXTA:** Visualization Interface Module is able to visualize the network and the output of traffic assignment, including Static Link Performance and Agent Trajectory.
 
-**e. Space-Time Simulation Module** utilizes the path flow output of Traffic Assignment Module to perform Space-Time Simulation, while the underlying traffic flow models in the Space-Time Simulation Module are Point Queue (PQ) and Spatial Queue (SQ). A simplified kinematic wave (KW) model can be also used in an advanced mode, similar to DTALite.
+**e. Space-Time Simulation Module** utilizes the path flow output of Traffic Assignment Module to perform Space-Time Simulation, while the underlying traffic flow models in the Space-Time Simulation Module are Point Queue (PQ) and Spatial Queue (SQ). A simplified kinematic wave (KW) model can be also used in an advanced mode, similar to DLSIM.
 
 **f. Capacity Management** aims to manage the static and time-dependent link capacity input for Space-Time Simulation, such as signal timing plans and multi-modal service plans.
 
@@ -146,7 +146,7 @@ Table 2. The differences between Static Traffic Assignment and DTA+ space-time s
 
 The specific instruction for the use of NeXTA and DLSIMis as follows:
 
-Step 0: **[Download and locate the project folder]** Download and unzip the release software package from github. Locate DLSIM file folder with node.csv, link csv, demand.csv and settings.csv. Typically, copy DTALite.exe and NeXTA.exe in the same folder for easy access.
+Step 0: **[Download and locate the project folder]** Download and unzip the release software package from github. Locate DLSIM file folder with node.csv, link csv, demand.csv and settings.csv. Typically, copy DLSIM.exe and NeXTA.exe in the same folder for easy access.
 
 Step 1: **[Check input files in Excel]** Open a file explorer, view or edit input files of node, link and demand csv files, in Excel or any text editor. Review and change the configuration in settings.csv in Excel.
 
@@ -158,7 +158,7 @@ Step 4: **[Check output files in Excel]** After the completion of DLSIM, users c
 
 Step 5: **[Visualize output files in NeXTA]** For static traffic assignment, NeXTA is able to display view link travel time, speed and volume, as well as path display in the agent dialog. For dynamic assignment and simulation, one can use NeXTA to view time-dependent queue and density.
 
-# Getting Started from NeXTA graphical user interface and running DTALite
+# Getting Started from NeXTA graphical user interface and running DLSIM
 
 ## Step 1: Download and locate the project folder, check CSV network files.
 
@@ -251,7 +251,7 @@ Table 3.1 File list for DLSIM
 | Output file|5a: link_performance.csv |Show the performance of each link, including the travel time, volume, and resource balance. |
 | |5b: agent.csv |Show the results of the assignment, including the volume, toll, travel time and distance of each path of each agent, as well as the link sequence and time sequence. |
 
-The related files used in DTALite are listed below.
+The related files used in DLSIM are listed below.
 
 **（1）Prepare input data**
 
@@ -347,3 +347,55 @@ Figure 3.3 Link volume visualization
 * A link is defined using upstream node and downstream node ids, with essential attributes such as length, free_speed, lanes, capacity, link_type, and coefficients of Volume Delay Function, typically required for static traffic assignment and mesoscopic traffic assignment.
 
 File 1a: node.csv
+
+| Field Name  | Description |  Sample Value |
+| --- | --- | --- |
+| name | Optional for visualization only | Main street @ Highland Dr. |
+| node_id | Node identification number | 1001 |
+| x_coord | Longitude or horizontal coordinate in any arbitrary geographic coordinate system. | 100 |
+| y_coord | Latitude or vertical coordinate horizontal coordinate in any arbitrary geographic coordinate system | 200 |
+| node_type | Optional text label for visualization and identifies of node | 1 |
+| zone_id  | Indication of node’s physical location | 1 |
+
+File 1b: link.csv
+
+| Field Name | Description | Sample Values |
+| --- | --- | --- |
+| name | Optional for visualization purposes | Main Street |
+| link_id | Link identification number of the road | 1003 |
+| from_node_id | Upstream node number of the link, must already be defined in node.csv | 1 |
+| to_node_id | Downstream node number of the link, must already be defined in node.csv | 3 |
+| link_type_name | Optional text label for visualization and data checking purposes | 1 |
+| dir_flag | Indication of directions of the link (=0, bi-direction; =1, single direction) | 1 |
+| length | The length of the link (between end nodes), measured in units of miles or km. | 10 |
+| free_speed | Free-flow speed on defined link. Suggested Unit: mph or kmph | 60 |
+| lanes | The number of lanes on the link | 1 |
+| capacity | The number of vehicles per hour per lane | 4000 |
+| link_type | Index of link type name | 1 |
+| link_type | Optional generalized toll cost of the link, which could also be the cost of fuel | 0 |
+| VDF_cap1 | Capacity used in the volume-delay function | 4000 |
+| VDF_alpha1 | Coefficient used in the volume-delay function | 0.15 |
+| VDF_beta1 | Coefficient used in the volume-delay function | 4 |
+
+## 4.2 Input for demand data
+
+* The specific files for demand layer is demand.csv
+
+* Travel demand is given by periods. Thus, one file defines total volume of demand and one file defines time periods.
+
+**File 2: demand.csv**
+
+| Field Name | Description | Sample Values |
+| --- | --- | --- |
+| o_zone_id | Origin zone number of the link, must already defined in node.csv | 1 |
+| d_zone_id | Destination zone number of the link, must already defined in node.csv | 2 |
+| demand | Travel demand | 1500 |
+
+## **4.3 Assignment and simulation configuration file**
+
+* The specific file for the configuration file is settings.csv.
+
+* It defines basic setting for the Network, and contains five sections, namely assignment, agent_type, link_type, demand_period, demand_file_list.
+
+**File 3: settings.csv**
+

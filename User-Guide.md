@@ -445,12 +445,12 @@ File 1b: link.csv
 
 | Field Name | Description | Sample Values |
 | --- | --- | --- |
-|  löink_id|  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| link_id | Link identification number of the road | 1 |
+| from_node_id | Upstream node number of the link, must already defined in input_node.csv | 1 |
+| to_node_id | Downstream node number of the link, must already defined in input_node.csv | 3 |
+| time_period | The simulation period of the agent HHMM format | 0700_0800 |
+| volume | Link based flow volume for the defined period |  5600|
+| travel_time | Link travel_time in minute |  |
+| speed | Average travel speed on the link |  |
+| VOC | Volume /capacity ratio |  |
+| notes |Some explanatory text |  |

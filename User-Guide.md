@@ -325,6 +325,7 @@ Table 3.11 link_performance.csv
 | 3002 | 3 | 2 | 0700_0800 | 5447.848 | 0 | 0 | 1.362 | period-based |
 | 1004 | 1 | 4 | 0700_0800 | 1552.149 | 30.322 | 59.362 | 0.517 | period-based |
 | 4002 | 4 | 2 | 0700_0800 | 1552.149 | 0 | 0 | 0.517 | period-based |
+
 From link_performance.csv, users are able to obtain the link volume, link travel_time, speed and VOC. For the above example (Table 3.11), the first link id is 1003, and the from-node of this link is 1, and the end-node of this link is 3. From 7:00 to 8:00, the volume on this link is 5447.848, and the travel time during this period is 30.322 (min), and the speed is 39.575 mile per hour, and the volume over capacity (VOC) is 1.362.
 
 （3）Visualize the output in NEXTA

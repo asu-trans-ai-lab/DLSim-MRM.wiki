@@ -213,3 +213,48 @@ Table 3.1 parameters
 |Demand|7000|
 |BPR alpha|0.15|
 |BPR beta|4|
+
+The travel time function is
+
+Freeway_TT = FFTT[1 + 0.15(v/c)4]
+
+Arterial _TT= FFTT[1 + 0.15((demand-v)/c)4]
+
+where:
+
+TT = link travel time
+
+FFTT= free-flow travel time of link
+
+v = link flow
+
+c = link capacity
+
+## 3.2 Detailed data structure description
+
+Generic network files used for DLSIMinclude files for three layers: physical layer, service layer and demand layer.
+
+Table 3.1 File list for DLSIM
+
+|File type | Index: file name| Description |
+| --- | --- | --- |
+|Input for physical layer |1a: node.csv |Define nodes in the network. |
+| |1b.: link.csv |Define links in the network with essential attributes for assignment. |
+|Input for demand layer |2: demand.csv |Define the demand of passengers on each OD pair, which could be extracted by demand_file_list.csv. |
+| Input configuration file| 3: settings.csv| Define basic setting for the Network, it contains five sections.|
+| |Section of assignment | Set the number of iteration and the mode of assignment.|
+| |Section of agent_type | Define attributes of each type of agent, including VOT (unit: dollar per hour) and PCE.|
+| |Section of link_type |Define types of links in the network |
+| | Section of demand_period| Define demand period, which could be extracted by demand_file_list|
+| |Section of demand_file_list |Define demand type, period, and format type. |
+|Input for service layer | 4: timing.csv|	Define space-time arcs for service based on the physical link with time window, time interval and travel time. |
+| Output file|5a: link_performance.csv |Show the performance of each link, including the travel time, volume, and resource balance. |
+| |5b: agent.csv |Show the results of the assignment, including the volume, toll, travel time and distance of each path of each agent, as well as the link sequence and time sequence. |
+
+The related files used in DTALite are listed below.
+
+**（1）Prepare input data**
+
+* node.csv
+   
+   Table 3.2 node.csv

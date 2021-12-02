@@ -281,3 +281,33 @@ The related files used in DTALite are listed below.
 | 4000 | 60 | 1 | 0 | 4000 | 0.15 | 4 |
 | 3000 | 60 | 2 | 30 | 3000 | 0.15 | 4 |
 | 3000 | 60 | 2 | 30 | 3000 | 0.15 | 4 |
+
+* demand.csv
+
+   Table 3.6 demand.csv
+| o_zone_id | d_zone_id | volume |
+| --- | --- | --- |
+| 1 | 2 | 7000 |
+
+* settings.csv
+
+There are different sections in the settings.csv file. And each section starts with the format of [section_name] along with the field names. There are five sections in the settings.csv, see in Table 3.4.
+
+**(2) Check output files**
+
+The files are the output of the previous input data.
+
+* agent.csv
+
+Table 3.10 agent.csv
+
+| agent_id | o_zone_id | d_zone_id | path_id | o_node_id | d_node_id |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 2 | 0 | 1 | 2 |
+| 2 | 1 | 2 | 1 | 1 | 2 |
+| **agent_type** | **demand_period** | **agent_type** | **toll** | **travel_time** | **distance** |
+| p | AM | p | 0 | 30.3224 | 20 |
+| p | AM | p | 0 | 30.3224 | 30 |
+|  | **node_sequence** | **link_sequence** | **time_sequence** |  |  |
+|  | 1;3;2; | 1003;3002; | 0730:00;0800:19;0800:19; |  |  |
+|  | 1;4;2; | 1004;4002; | 0800:19;0830:38;0830:38 |  |  |

@@ -49,6 +49,56 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 ## Introduction
 
+Motivated by a wide range of transportation network analysis needs, static traffic assignment (STA) and dynamic traffic assignment (DTA) models have been increasingly recognized as a set of important tools for assessing operational performances of those applications at different spatial resolutions (e.g., network, corridor and individual segment levels) and across various analysis temporal regimes (e.g., peak hours, entire day and second-by-second). The mathematical modeling and related volume-delay functions are described in Appendix.
+
+The advances of STA and DTA are built upon the capabilities of integrated flow assignment and simulation models in describing the formation, propagation, and dissipation of traffic congestion in a transportation network.
+
+1. **Bridging the gap from macroscopic static assignment to mesoscopic dynamic assignment**
+
+   Planning practitioners have recognized the full potential of DTA modeling methodologies that describe the propagation and dissipation of system congestion with time-dependent trip demands in a transportation network. In April 2009, the TRB Network Modeling Committee conducted a DTA user survey through the FHWA TMIP mail list, which identified the following top 5 technical barriers:
+
+* DTA requires more data than are available or accessible to most users (47%)
+
+* Setting up a DTA model consumed inordinate resource (44%)
+
+* Cost/benefit of implementation is unclear (45%)
+
+* DTA tools take too long to run (35%)
+
+* The underlying modeling approaches are not transparent (35%)
+
+The development goal of DTALite aims to provide an integrated open-source package for strategic traffic analysis that includes both static traffic assignment and dynamic traffic simulation to reflect the impact of road capacity constraints. The underlying volume-delay models include BPR functions and its extension of BPR-X. Three traffic stream models, namely, point queue model, spatial queue model and simplified kinematic wave models, are embedded in the mesoscopic simulator to describe queueing behavior at bottlenecks with tight capacity constraints.
+
+1. **Adopting open network standard of GMNS**
+   
+   General Travel Network Format Specification is a product of Zephyr Foundation, which aims to advance the 
+    field through flexible and efficient support, education, guidance, encouragement, and incubation. Further  
+    details can be found in 
+   
+   https://zephyrtransport.org/projects/2-network-standard-and-tools/
+
+2. **Integrated graphic user interface and analysis package**
+
+   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DTALite + NeXTA aims to
+
+* provide an open-source code base to enable transportation researchers and software developers to expand its range of Strategic Traffic Assignment capabilities to various traffic management analysis applications.
+
+* present results to other users by visualizing traffic flow dynamics and traveler route choice behavior in an integrated 2D environment.
+
+* provide a free education tool for students to understand the complex decision-making process in transportation planning and optimization processes.
+
+1. parallel computing on shared memory multi-core computer
+
+   Emerging multi-core computer processor techniques are offering unprecedented available parallel computing power, on most of laptops and desktops currently available in the market. To exploit this paradigm change in computing, we will require a new software architecture and algorithm design so as to facilitate the most efficient use of emergent parallel hardware.
+
+2. Integrated signal timing optimization (to be added)
+
+3. Integrated OD demand estimation through path flow estimator (to be added)
+
+   The latest software release can be downloaded at our Github website. The source code can be downloaded at https://github.com/asu-trans-ai-lab/DLSIM. Table 1 illustrates the contents of different folders at Github https://github.com/asu-trans-ai-lab/DLSIM.
+
+Table 1. contents of folders at Github.
+
 ## 1.1. Motivation
 
 ## 1.2. System Architecture

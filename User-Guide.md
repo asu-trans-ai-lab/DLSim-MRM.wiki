@@ -458,19 +458,117 @@ File 1b: link.csv
 **File 5b: agent.csv**
 | Field Name | Description | Sample Value |
 | --- | --- | --- |
-|  agent_id|  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| agent_id | Node identification number | 1 |
+| o_zone_id | Origin zone number of the agent | 1 |
+| d_zone_id | Destination zone number of the agent | 2 |
+| path_id | Path identification number | 0 |
+| o_node_id | Origin node number of the agent | 1 |
+| d_node_id | Destination node number of the agent | 2 |
+| agent_type | Type of the agent | p |
+| demand_period | Name of the demand period | AM |
+| volume | Flow volume assigned on the agent | 5600 |
+| toll | The amount of money/time that agent pays, unit: dollar	 | 360 |
+| travel_time | The total time from the origin to the destination of the agent | 31.5 |
+| distance | The total travel distance from the origin to the destination of the agent, unit: mile or km as users defined for length in link.csv | 20 |
+| node_sequence | The number of nodes through which agents pass in turn	| 1;3;2; |
+| link_sequence | The number of links through which agents pass in turn | 1003;3002; |
+| time_sequence | Time point through which agents pass in turn | 0730:00;0745:45;0801:31; |
+| time_decimal_sequence | The number of decimal times through which agents pass in turn	| 450.00;465.76;481.52;|
+
+## Appendix: From mathematical modeling to network-based assignment and simulation
+
+1. Link volume-delay function in static traffic assignment
+
+   There are a number of key components for the static traffic assignment procedure.
+
+* input trip table describes the flow per hour from each origin zone to each destination zone
+
+* a traffic network consisting of nodes, links and link volume delay functions
+
+* volume-delay function such as BPR **(Bureau of Public Roads)** relationship that shows increased link travel time as an increase in link volume
+
+   TT = FFTT[1 + 0.15(v/c)4]
+
+where:
+
+TT = link travel time
+
+FFTT= free-flow travel time of link
+
+v = link flow
+
+c = link capacity
+
+[Remark: the link travel time function typically is only dependent on its own flow, while ignoring link volume on opposing or conflicting directions. The link capacity might not be a strict upper limit on flow, e.g. specified by highway capacity manual.]
+
+As one of the simplest cases of behavior, User Equilibrium (UE) Principle assumes users are “greedy” and are familiar with the system. Equilibrium requires iteration to reach the following two principles:
+
+Principle A: No individual trip maker can reduce his path costs by switching routes.
+
+Principle B: All used routes between an O-D pair have equal and minimum costs
+
+While all unused routes have greater or equal costs (to the used path costs).
+
+Wardrop (1952) proposed the user equilibrium and system optimal principles of route choice behavior in his seminal paper, and Beckman et al. (1956) formulated the static user equilibrium traffic assignment problem as an equivalent convex mathematical programming problem. Since their influential contributions, the development of the static network assignment formulations, algorithms and applications have made remarkable progress. The books by Sheffi (1985) and Patriksson (1994) provide the most comprehensive coverage on the static traffic assignment problem and its variants.
+
+General mathematical descriptions of traffic assignment
+
+Traffic assignment loads an origin-destination (OD) trip matrix onto links of a traffic network, while satisfying a certain route choice behavioral model, e.g., deterministic user equilibrium. Traffic assignment is used to predict/estimate how trip-makers may shift to other routes or departure times in response to a number of strategies such as road pricing, incidents, road capacity improvement and traffic signal re-timing.
+
+For example, tolling typically lead to traffic diversion on alternative routes and/or other transportation modes, and many traffic congestion mitigation strategies should be developed to improve the capacity to which the traffic may be diverted, for example, signal optimization, traveler information provision, and transit operation.
+
+The common time periods include morning peak, afternoon peak and off-peak, and we can use the time of day factor to calculate the trip in the peak hour (e.g., morning peak may be 11% of daily traffic) from a 24 hour demand volume.
+
+By using a simplified static traffic assignment formulation, the following mathematic description adopts the related sections in the paper titled “Equivalent Gap Function-Based Reformulation and Solution Algorithm for the Dynamic User Equilibrium Problem” by Lu, Mahmassani and Zhou in (2009). One can consider the extended DTA formulation by adding a time index dimension.
+
+Consider a network G = (N, A), where N is a finite set of nodes and A is a finite set of directed links (i, j), iN and jN. Associated with each link (i, j) is the link travel time sij(t) required to traverse link (i, j) when departing at time interval tS from node i. For simplicity and without loss of generality, sij(t) is regarded as link travel time, though it can be generalized to include travel time, out-of-pocket cost and other travel impedances that may incur when traversing link (i, j) at time t. Travel time and cost are used interchangeably in this paper. Other important notation and variables are summarized below.
+
+O subset of origin nodes; O N
+
+D subset of destination nodes; D N.
+
+T set of departure time intervals.
+
+o subscript for an origin node, oO.
+
+d subscript for a destination node, dD.
+
+set of all feasible paths for a given triplet (o, d).
+
+p subscript for a path p.
+
+number of trips departing from node o to node d.
+
+number of trips departing from o to d and assigned to path p.
+
+r path flow vector, r = {, o O, d D, and p }.
+
+path travel cost (or time) for the travelers departing from o to d and assigned to path p;, and is a function of the path flow vector r.
+
+c(r) vector of path travel costs; c(r) = {, o O, d D, and p }.
+
+The OD demand pattern for the entire planning horizon (i.e.,, o, d is assumed to be known a priori. The key behavioral assumption for the path choice decision is as follows: in a disutility-minimization framework, each trip-maker is rational and chooses a path that minimizes the travel cost. Specifically, for each trip-maker in, a path p* will be selected if and only if .
+
+Given the assumptions above, the problem is to solve the UE traffic assignment problem, with a given OD demand, to obtain a path flow pattern satisfying the UE conditions. Specifically, the goal is to determine a UE path flow vector (routing policies) over a vehicular network for each OD pair and each departure time interval (i.e., r* {, o, d, and p }.
+
+By the above UE definition, all trips in a network are equilibrated in terms of actual experienced path costs, so it is necessary to determine the experienced path costs c(r) for a given path flow vector r. To this end, a simulation-based dynamic traffic (or network loading) model is used to obtain the experienced path cost vector. It should be noted that the algorithm is independent of the specific dynamic traffic model selected; any (macroscopic, microscopic or mesoscopic) dynamic traffic model capable of capturing complex traffic flow dynamics, in particular the effect of physical queuing, as well as preventing violations of the first-in-first-out property, can be embedded into the proposed solution algorithm.
+
+With the introduction of the gap function Gap(r, ), the proposed nonlinear minimization problem (NMP) is presented as the following.
+
+(1)
+
+Subject to , o, d (2)
+
+, o, d, and pP(o, d) (3)
+
+, o, d, and pP(o, d) (4)
+
+In the above NMP reformulation, both and r are independent decision variables and hence the gap function is a function of both r and (i.e., Gap(r, )), where and r are connected with each other through inequality constraint (3). Gap(r, ) provides a measure of the violation of the UE conditions in terms of the difference between the total actual experienced path travel cost and the total shortest path cost evaluated at any given path flow pattern r. The difference vanishes when the path flow vector r* satisfies the UE conditions. Thus, solving the UE problem can be viewed as a process of finding the path flow vector r* and * such that Gap(r*, *) = 0.
+
+© 2021 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Docs
+Contact GitHub

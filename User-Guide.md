@@ -409,12 +409,22 @@ File 1b: link.csv
 |  | name | Full name of the agent type	 | Passengers or vehicles |
 |  | VOT | Value of time for the agent	 | 10 |
 |  | PCE | Passenger Car Equivalent (PCE) of the agent | 1 |
-| link_type | time_period | Demand period identification number (type: integer)	 | 0600_1200 |
+| link_type | time_period | Time period expressed by HHMM_HHMM | 0600_1200 |
 | demand_period | demand_period_id | Demand period identification number (type: integer) | 1|
-|  | demand_period | Name of the demand period (type: string)	 | AM  |
+|  | demand_period | Name of the demand period (type: string) | AM  |
 |  | time_period | Time period expressed by HHMM_HHMM | 0600_1200 |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| demand_file_list | file_sequence_no | Sequence number of reading the files | 1 |
+|  | file_name | Name of the file to be read | demand |
+|  | format_type | column for three columns, agent_csv, routing policy | Column |
+|  | demand_period | Name of the demand period | AM |
+|  | agent_type | Abbreviation of the agent type | p |
+
+## 4.4 Input for signal timing and service layer
+
+* The specific files for service layer is timing.csv.
+
+* Service arcs are the physical link added with time dimension, which could describe the time periods of a certain link for open access.
+
+* Agents providing transport service in the network must use certain services arcs, which are predetermined.
+
+File 4: timing.csv

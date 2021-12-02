@@ -21,7 +21,9 @@ References - Information oriented
 
 Discussions - Understanding oriented tutorials in [*ASU Transportation AI Lab](https://www.youtube.com/channel/UCpwXRD0kEkR5iQ77iCXCNuQ/videos) by Dr. Xuesong (Simon) Zhou
 
-[*recent advances](https://www.youtube.com/watch?v=dj6c6h4mWfI&t=4s) by Dr. Cafer Avci
+Progress - Development oriented
 
-[Streamlined-Workflow](https://github.com/asu-trans-ai-lab/DLSim/wiki/Streamlined-Workflow)
-
+* [*recent advances](https://www.youtube.com/watch?v=dj6c6h4mWfI&t=4s) by Dr. Cafer Avci
+* [Streamlined-Workflow](https://github.com/asu-trans-ai-lab/DLSim/wiki/Streamlined-Workflow)
+* [[Slides introducing DLSIM]]
+* [[In-Depth Video Discussions]]

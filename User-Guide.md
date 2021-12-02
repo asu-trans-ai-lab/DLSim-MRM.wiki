@@ -14,7 +14,7 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 [1.1. Motivation 2](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#1.1-Motivation)
 
-[1.2 System Architecture 4](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#System-Architecture)
+[1.2 System Architecture 4](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#1.2-System-Architecture)
 
 [1.3. 5 steps of performing traffic analysis using CSV files 6](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide#5-steps-of-performing-traffic-analysis-using-CSV-files)
 

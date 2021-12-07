@@ -13,10 +13,11 @@ How-to Guide - Problem oriented
 * [DLSIM-Theory](https://github.com/asu-trans-ai-lab/DLSim/wiki/DLSIM-Theory)
 * [User Guide](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide)
 * [Incident and Workzone](https://github.com/asu-trans-ai-lab/DLSim/wiki/workzone)
+* [Traffic-Signal-Timing-Modeling](https://github.com/asu-trans-ai-lab/DLSim/wiki/Traffic-Signal-Timing-Modeling)
 * [Real time information](https://github.com/asu-trans-ai-lab/DLSim/wiki/realtimeinformation)
 * [Variable Message Signs](https://github.com/asu-trans-ai-lab/DLSim/wiki/VMS)
 * [Price and credit](https://github.com/asu-trans-ai-lab/DLSim/wiki/LR_Price)
-* [Traffic-Signal-Timing-Modeling](https://github.com/asu-trans-ai-lab/DLSim/wiki/Traffic-Signal-Timing-Modeling)
+* [Activity chain and path](https://github.com/asu-trans-ai-lab/DLSim/wiki/activity_path)
 * [[Tips & Tricks]]
 * [[Frequently Asked Questions]]
 * [[Error Messages]]

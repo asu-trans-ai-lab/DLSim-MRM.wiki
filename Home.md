@@ -6,8 +6,8 @@ This is a repository for community development of the DLSIM package. We have org
 Tutorials - Learning oriented
 
 * [Getting Started](https://github.com/asu-trans-ai-lab/DLSim/wiki/getting_started)
-* [Data flow chart] (https://github.com/asu-trans-ai-lab/DLSim/wiki/data-flow-chart)
-* [Tutorials] (https://github.com/asu-trans-ai-lab/DLSim/wiki/tutorials)
+* [Data flow chart](https://github.com/asu-trans-ai-lab/DLSim/wiki/data-flow-chart)
+* [Tutorials](https://github.com/asu-trans-ai-lab/DLSim/wiki/tutorials)
 
 How-to Guide - Problem oriented
 

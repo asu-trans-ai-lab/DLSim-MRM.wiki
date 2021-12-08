@@ -8,8 +8,8 @@ assignment_mode = dta: (macroscopic) routing module -> (mesoscopic) simulation m
 (macroscopic) routing module -> static MOE files as the model based estimates
 (mesoscopic) simulation module -> dynamic MOE files as simulation based estimates 
 
-## Key point: Understand the connection and recognize potential inconsistency between different resolutions 
-Needs for using internally consistent VDF such as fluid queue based VDF
+**Key point: Understand the connection and recognize potential inconsistency between different resolutions **
+**Needs for using internally consistent VDF such as fluid queue based VDF**
 
 1. static_link_performance.csv, vs dynamic_link_performance.csv
 

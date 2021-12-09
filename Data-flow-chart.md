@@ -16,9 +16,11 @@ Network data block has 2 main input files as node.csv, link.csv.
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/node_csv.png)
 
+Fig.2: node.csv
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/link_csv.png)
 
+Fig.3: link.csv
 
 ## b. Demand and setting data
 
@@ -26,9 +28,11 @@ Demand and setting data block has 2 main input files as demand.csv, settings.csv
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/demand_csv.png)
 
+Fig.4: demand.csv
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/settings_csv.png)
 
+Fig.5: settings.csv
 
 ## c1. Scenario
 
@@ -36,11 +40,15 @@ Scenario data block has 3 main input files as work zone, incident, information.
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/scenario_csv.png)
 
+Fig.6: scenario.csv
+
 ## c2. Signal timing
 
 Signal timing data block has 2 main input files as cycle time, green time.
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/signal_timing_csv.png)
+
+Fig.7: TD_link_state.csv
 
 # 2. Routing Module
 

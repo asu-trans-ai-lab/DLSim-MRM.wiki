@@ -110,7 +110,21 @@ reduced time-dependent outflow capacity in the queue-based simulation
 
 ## h. Static result
 
+### h1. static_link_performance.csv
+
+### h2. path_flow.csv
+
+### h3. accesibility.csv
+
 ## i. Dynamic result
+
+### i1. dynamic_link_performance.csv
+
+### i2. path_flow.csv(dynamic)
+
+### i3. agent.csv
+
+### i4. trajectory.csv
 
 # 6. Visualization and data exchange module:
 

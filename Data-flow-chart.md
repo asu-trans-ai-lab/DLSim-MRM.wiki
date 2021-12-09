@@ -128,12 +128,12 @@ reduced time-dependent outflow capacity in the queue-based simulation
 
 # 6. Visualization and data exchange module:
 
-## 6.1 NeXTA
+## j. NeXTA
 reads static and dynamic files
 static MOE is displayed as text through the configuration tool, link volume and speed visualized at time = 0 
 dynamic MOE is displayed through dynamic MOE dialog, link volume, speed and density, visualized at time > 0 during 24-hour horizon
 
-## 6.2 CAV-API
+## k. CAV-API
 Macroscopic-level data exchanges 
  link-based static signal timing data based cycle time, green time for each analysis period 
  link-based static capacity, perceived travel time for routing through LR prices and credit on entire analysis period 

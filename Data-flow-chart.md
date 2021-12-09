@@ -8,23 +8,23 @@ DLSim consists of 6 main modules as follows:
 
 # 1. Input data module
 
-DLSim uses different types of input data depends on desired simulation type which include static or static+dynamic.
+DLSim uses different types of input data depends on desired simulation type which include static or static+dynamic. If users want to use only static mode which include user equilibrium assignment mode, they should present the files in the blocks **a** and **b**.
 
 ## a. Network data
 
-node.csv, link.csv
+Network data block has 2 main input files as node.csv, link.csv.
 
 ## b. Demand and setting data
 
-demand.csv, settings.csv
+Demand and setting data block has 2 main input files as demand.csv, settings.csv.
 
 ## c1. Scenario
 
-work zone, incident, information
+Scenario data block has 3 main input files as work zone, incident, information.
 
 ## c2. Signal timing
 
-cycle time, green time
+Signal timing data block has 2 main input files as cycle time, green time.
 
 # 2. Routing Module
 
@@ -32,8 +32,7 @@ cycle time, green time
 
 ## e. Dynamic routing
 
-node link settings
-assignment_mode = ue: (macroscopic) routing module  
+
 
 routing module -> static MOE files
 assignment_mode = dta: (macroscopic) routing module -> (mesoscopic) simulation module 

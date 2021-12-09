@@ -1,6 +1,37 @@
+# Data flow of DLSim
+
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_Data_Flow_Chart.jpeg)
 
-# 1.Basic input
+Fig.1: Flow chart of DLSim
+
+DLSim consists of 6 main modules as follows:
+
+# 1. Input data module
+
+DLSim uses different types of input data depends on desired simulation type which include static or static+dynamic.
+
+## a. Network data
+
+node.csv, link.csv
+
+## b. Demand and setting data
+
+demand.csv, settings.csv
+
+## c1. Scenario
+
+work zone, incident, information
+
+## c2. Signal timing
+
+cycle time, green time
+
+# 2. Routing Module
+
+## d. Static routing
+
+## e. Dynamic routing
+
 node link settings
 assignment_mode = ue: (macroscopic) routing module  
 
@@ -15,7 +46,6 @@ assignment_mode = dta: (macroscopic) routing module -> (mesoscopic) simulation m
 
 1. static_link_performance.csv, vs dynamic_link_performance.csv
 
-# 2. Routing Module
 static_link_performance is generated VDF based estimates
 
 dynamic_link_performance is generated from the meso simulation 
@@ -34,7 +64,7 @@ run iteratively through VDF for estimating travel time for the entire analysis p
 --> generate VDF based estimated travel time in path_flow.csv
 --> generate OD-level VDF based travel time in accessibility.csv
 
-# 3. Simulation Module 
+# 3. Traffic flow modelling module 
 
 insider simulator 
   for VMS and real time information users, consider additional simulated travel time from the queueing 
@@ -48,15 +78,23 @@ end for
 --> genenate the experienced path-level travel time for individual vehicles in agent.csv
 --> generate the experienced link-level time sequences for individual vehicles in trajectory.csv
 
-# 4. Scenario modeling
+# 4. Simulation module
 macroscopic process
 use modified travel time in VDF based routing 
 
 mesoscopic process
 reduced time-dependent outflow capacity in the queue-based simulation
 
-# 5. Two external components:
-## 5.1 MeshAPI
+# 5. Output module:
+
+# 6. Visualization and data exchange module:
+
+## 6.1 NeXTA
+reads static and dynamic files
+static MOE is displayed as text through the configuration tool, link volume and speed visualized at time = 0 
+dynamic MOE is displayed through dynamic MOE dialog, link volume, speed and density, visualized at time > 0 during 24-hour horizon
+
+## 6.2 CAV-API
 Macroscopic-level data exchanges 
  link-based static signal timing data based cycle time, green time for each analysis period 
  link-based static capacity, perceived travel time for routing through LR prices and credit on entire analysis period 
@@ -66,9 +104,6 @@ Mesoscopic-level data exchanges:
  link-based dynamic capacity, signal timing data for each second/min
  route suggestions for each OD pair, information classes, individual vehicles
 
-## 5.2 NeXTA
-reads static and dynamic files
-static MOE is displayed as text through the configuration tool, link volume and speed visualized at time = 0 
-dynamic MOE is displayed through dynamic MOE dialog, link volume, speed and density, visualized at time > 0 during 24-hour horizon
+
 
 

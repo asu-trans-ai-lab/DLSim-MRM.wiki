@@ -1,3 +1,5 @@
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_Data_Flow_Chart.jpeg)
+
 # 1.Basic input
 node link settings
 assignment_mode = ue: (macroscopic) routing module  

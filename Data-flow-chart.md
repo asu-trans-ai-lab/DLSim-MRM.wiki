@@ -51,10 +51,10 @@ dynamic_link_performance is generated from the meso simulation
 
 travel time used in routing engine
 
-## first stage: static VDF based estimates as initial values for travel time 
+first stage: static VDF based estimates as initial values for travel time 
  + LR price based modifications 
   
-## second stage: 
+second stage: 
 for VMS and real time information users, consider additional LR price based modifications in the second stage routing before simulation 
 
 

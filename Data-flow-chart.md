@@ -36,7 +36,7 @@ Fig.5: settings.csv
 
 ## c1. Scenario
 
-Scenario data block has 3 main input files as work zone, incident, information.
+Scenario data block has 3 main parameters as work zone, incident, information in scenario.csv.
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/scenario_csv.png)
 
@@ -44,7 +44,7 @@ Fig.6: scenario.csv
 
 ## c2. Signal timing
 
-Signal timing data block has 2 main input files as cycle time, green time.
+Signal timing data block has 2 main parameters as cycle time, green time in TD_link_state.csv.
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/singal_timing_csv.png)
 

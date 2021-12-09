@@ -65,6 +65,17 @@ run iteratively through VDF for estimating travel time for the entire analysis p
 
 # 3. Traffic flow modelling module 
 
+## f1. Spatial queue
+
+
+## f2. Kinematic wave
+
+## f3. Simplified car following
+
+## f4. Multiresolution moving block
+
+
+
 insider simulator 
   for VMS and real time information users, consider additional simulated travel time from the queueing 
 
@@ -78,6 +89,9 @@ end for
 --> generate the experienced link-level time sequences for individual vehicles in trajectory.csv
 
 # 4. Simulation module
+
+## g. Traffic mesh net-based mesosopic traffic simulator
+
 macroscopic process
 use modified travel time in VDF based routing 
 
@@ -85,6 +99,10 @@ mesoscopic process
 reduced time-dependent outflow capacity in the queue-based simulation
 
 # 5. Output module:
+
+## h. Static result
+
+## i. Dynamic result
 
 # 6. Visualization and data exchange module:
 

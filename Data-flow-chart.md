@@ -46,7 +46,7 @@ Fig.6: scenario.csv
 
 Signal timing data block has 2 main input files as cycle time, green time.
 
-![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/signal_timing_csv.png)
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/singal_timing_csv.png)
 
 Fig.7: TD_link_state.csv
 

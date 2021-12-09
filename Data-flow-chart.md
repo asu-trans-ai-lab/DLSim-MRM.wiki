@@ -30,32 +30,40 @@ Signal timing data block has 2 main input files as cycle time, green time.
 
 ## d. Static routing
 
+(macroscopic) routing module -> static MOE files as the model based estimates
+outing module -> static MOE files
+static_link_performance is generated VDF based estimates
+first stage: static VDF based estimates as initial values for travel time 
+ + LR price based modifications 
+  
+### Fluid queue-based VDF for travel time estimation
+
+
+### Label correcting algorithm for finding shortest path
+
+
+### Column pool-based traffic assignment
+
+
 ## e. Dynamic routing
 
-
-
-routing module -> static MOE files
 assignment_mode = dta: (macroscopic) routing module -> (mesoscopic) simulation module 
-
-(macroscopic) routing module -> static MOE files as the model based estimates
 (mesoscopic) simulation module -> dynamic MOE files as simulation based estimates 
+dynamic_link_performance is generated from the meso simulation 
+second stage: 
+for VMS and real time information users, consider additional LR price based modifications in the second stage routing before simulation 
+
+### Road resource constraint-based price and credit
+
+### Space-time-state-based dynamic programming
+
+### Trip chaining and VRP with multiple activity locations
+
 
 **Key point: Understand the connection and recognize potential inconsistency between different resolutions **
 **Needs for using internally consistent VDF such as fluid queue based VDF**
 
-1. static_link_performance.csv, vs dynamic_link_performance.csv
 
-static_link_performance is generated VDF based estimates
-
-dynamic_link_performance is generated from the meso simulation 
-
-travel time used in routing engine
-
-first stage: static VDF based estimates as initial values for travel time 
- + LR price based modifications 
-  
-second stage: 
-for VMS and real time information users, consider additional LR price based modifications in the second stage routing before simulation 
 
 
 run iteratively through VDF for estimating travel time for the entire analysis period 

@@ -41,7 +41,7 @@ What needs to be done for time-dependent OD demand in NeXTA can be summarized in
 ### B: Lane capacity
 
 The network for DTA model is usually from Regional Travel Demand Model. 
-Through the settings in import_GIS_settings.csv file, those various GIS network shape files from Regional Travel Demand Model can be imported into NeXTA and read by DTALite. 
+Through the settings in import_GIS_settings.csv file, those various GIS network shape files from Regional Travel Demand Model can be imported into NeXTA and read by DLSim. 
 
 However, the lane capacity from macroscopic travel model is relative lower than its real value, because for static traffic assignment, reduced capacity can make up those lost travel time, to some extent, like the real stop time at intersections.
 
@@ -54,7 +54,7 @@ In NeXTA, there is one column called “capacity_adjustment_factor” in input_l
 
 ### C: Traffic flow model
 
-In DTALite, four traffic flow models are applied for traffic state calculation.
+In DLSim, four traffic flow models are applied for traffic state calculation.
 
 **Table 4 Application of Traffic Flow Models in DLSIM**
 
@@ -65,7 +65,7 @@ In DTALite, four traffic flow models are applied for traffic state calculation.
 | **Spatial queue** | Yes(its inflow capacity is infinite, and its outflow capacity is lane capacity and storage capacity of next lane) | Yes | No |
 | **Newell&#39;s simplified KW model** | Yes(its inflow capacity is equal to its outflow capacity under free-flow traffic state for each lane) | Yes | Yes, applied on freeway only |
 
-For detailed illustration about link capacity considered by different traffic flow models, please refer to the DTALite white paper ([https://docs.google.com/file/d/0B7B\_ItZxmow6TkNxRVA3Nk1kMVk/edit](https://docs.google.com/file/d/0B7B_ItZxmow6TkNxRVA3Nk1kMVk/edit)).
+For detailed illustration about link capacity considered by different traffic flow models, please refer to the DLSim white paper ([https://docs.google.com/file/d/0B7B\_ItZxmow6TkNxRVA3Nk1kMVk/edit](https://docs.google.com/file/d/0B7B_ItZxmow6TkNxRVA3Nk1kMVk/edit)).
 # 3. Supply Side
 ### D: Jam density K**** jam
 
@@ -96,7 +96,7 @@ Figure 4 Illustration of Diverge.
 # 4. Travel Behavior
 ### F: Route Choice Model
 
-In DTALite, the route choice is based on generalized travel cost, so the parameters regarding the travel cost should be calibrated. 
+In DLSim, the route choice is based on generalized travel cost, so the parameters regarding the travel cost should be calibrated. 
 Generalized travel cost = generalized travel time + toll /VOT+ operation cost/VOT
 Generalized travel time = arterial travel time + coeff * freeway travel time
 Operation cost = operation cost of distance unit * distance
@@ -130,7 +130,7 @@ Usually, users can choose some specific main corridors/paths to check whether or
 
 Through the above iterative calibration and checking on factors from A to H, the difference between observed data and simulated data maybe still cannot be ideally solved, so one approach to obtaining the balance between observed data and prior seed matrix is designed, that it, OD matrix estimation.
 
-In DTALite, the detailed methodology and operation process about OD demand estimation can be found at the link [https://docs.google.com/document/d/1hlOgTN4C8zEVzdEMp0VBIb1DteqJoD4\_ewct\_qbfnnU/edit](https://docs.google.com/document/d/1hlOgTN4C8zEVzdEMp0VBIb1DteqJoD4_ewct_qbfnnU/edit).
+In DLSim, the detailed methodology and operation process about OD demand estimation can be found at the link [https://docs.google.com/document/d/1hlOgTN4C8zEVzdEMp0VBIb1DteqJoD4\_ewct\_qbfnnU/edit](https://docs.google.com/document/d/1hlOgTN4C8zEVzdEMp0VBIb1DteqJoD4_ewct_qbfnnU/edit).
 
 # 7. Validation on the Calibrated Model 
 After the above calibration, what needs to do is to validate the calibrated model.

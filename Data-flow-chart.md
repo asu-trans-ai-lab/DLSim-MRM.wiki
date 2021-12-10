@@ -98,8 +98,11 @@ for VMS and real time information users, consider additional LR price based modi
 
 
 run iteratively through VDF for estimating travel time for the entire analysis period 
+
 --> generate the static link_performance file, 
+
 --> generate VDF based estimated travel time in path_flow.csv
+
 --> generate OD-level VDF based travel time in accessibility.csv
 
 # 3. Traffic flow modelling module 
@@ -123,8 +126,11 @@ for each simulation time interval
 end for
 
 --> generates the dynamic link_performance file 
+
 --> generate averaged simulated travel time in path_flow.csv
+
 --> genenate the experienced path-level travel time for individual vehicles in agent.csv
+
 --> generate the experienced link-level time sequences for individual vehicles in trajectory.csv
 
 # 4. Simulation module

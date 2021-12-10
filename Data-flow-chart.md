@@ -55,10 +55,12 @@ Fig.7: TD_link_state.csv
 ## d. Static routing
 
 (macroscopic) routing module -> static MOE files as the model based estimates
+
 outing module -> static MOE files
+
 static_link_performance is generated VDF based estimates
-first stage: static VDF based estimates as initial values for travel time 
- + LR price based modifications 
+
+first stage: static VDF based estimates as initial values for travel time + LR price based modifications 
   
 ### Fluid queue-based VDF for travel time estimation
 
@@ -72,9 +74,13 @@ first stage: static VDF based estimates as initial values for travel time
 ## e. Dynamic routing
 
 assignment_mode = dta: (macroscopic) routing module -> (mesoscopic) simulation module 
+
 (mesoscopic) simulation module -> dynamic MOE files as simulation based estimates 
+
 dynamic_link_performance is generated from the meso simulation 
+
 second stage: 
+
 for VMS and real time information users, consider additional LR price based modifications in the second stage routing before simulation 
 
 ### Road resource constraint-based price and credit
@@ -85,6 +91,7 @@ for VMS and real time information users, consider additional LR price based modi
 
 
 **Key point: Understand the connection and recognize potential inconsistency between different resolutions **
+
 **Needs for using internally consistent VDF such as fluid queue based VDF**
 
 
@@ -125,9 +132,11 @@ end for
 ## g. Traffic mesh net-based mesosopic traffic simulator
 
 macroscopic process
+
 use modified travel time in VDF based routing 
 
 mesoscopic process
+
 reduced time-dependent outflow capacity in the queue-based simulation
 
 # 5. Output module:

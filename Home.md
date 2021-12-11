@@ -29,7 +29,7 @@ References - Information oriented
 * [[Programming Guide]]
 
 Discussions - Understanding oriented 
-
+* [*In-depth Understanding] "Deep-Learning Guide" by Mohmmad
 * Tutorials in [*ASU Transportation AI Lab](https://www.youtube.com/channel/UCpwXRD0kEkR5iQ77iCXCNuQ/videos) by Dr. Xuesong (Simon) Zhou
 * [*recent advances](https://www.youtube.com/watch?v=dj6c6h4mWfI&t=4s) by Dr. Cafer Avci
 * [Streamlined-Workflow](https://github.com/asu-trans-ai-lab/DLSim/wiki/Streamlined-Workflow)

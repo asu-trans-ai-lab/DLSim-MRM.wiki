@@ -92,14 +92,17 @@ run iteratively through VDF for estimating travel time for the entire analysis p
 
 # 3. Traffic flow modelling module (Leading developer: Dr. Cafer Avci)
 [DTALite traffic flow modeling white paper](https://www.tandfonline.com/doi/full/10.1080/23311916.2014.961345)
+
+To capture queue formation, spillback, and dissipation through simplified traffic flow models on both meso and microscopic scales, DLSim uses DTALite's computational framework to utilize a minimal set of traffic flow model parameters, such as outflow, inflow capacity, and storage capacity constraints, in its cross-resolution simulation engine, which is illustrated in ![Cross-resolution queue-based simulation engine](https://www.tandfonline.com/doi/full/10.1080/23311916.2014.961345#)
+
 ## f1. Spatial queue
 
 ## f2. Kinematic wave
 
 ## f3. Simplified car following
-
+*** pls refer to Cafer's dissertation 
 ## f4. Multiresolution moving block
-
+*** pls refer to Part B paper.
 
 insider simulator 
   for VMS and real time information users, consider additional simulated travel time from the queueing 
@@ -128,7 +131,7 @@ mesoscopic process
 
 reduced time-dependent outflow capacity in the queue-based simulation
 
-# 5. Output module: (Data inventory manager Dr. Xuesong Simon Zhou)
+# 5. Output module: 
 
 ## h. Static result
 

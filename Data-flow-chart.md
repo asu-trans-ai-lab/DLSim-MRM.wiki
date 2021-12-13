@@ -10,6 +10,7 @@ DLSim consists of 6 main modules as follows:
 
 DLSim uses different types of input data depends on desired simulation type which include static or static+dynamic. If users want to use only static mode which include user equilibrium assignment mode, they should present the files in the blocks **a** and **b**.
 
+ [GMNS data specification](https://github.com/zephyr-data-specs/GMNS)
 ## a. Network data
 
 Network data block has 2 main input files as node.csv, link.csv.
@@ -43,25 +44,21 @@ Scenario data block has 3 main parameters as work zone, incident, information in
 Fig.6: scenario.csv
 
 ## c2. Signal timing
-
-Signal timing data block has 2 main parameters as cycle time, green time in TD_link_state.csv.
+link.csv 
+Signal timing data block has 4 main parameters as cycle time, start and end of green time for each link with movement text id (mvmt_txt_id) n link.csv.
+** add the signal file picture. 
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/singal_timing_csv.png)
 
-Fig.7: TD_link_state.csv
+Fig.7: TD_link_state.csv (output of signal timing) 
 
 # 2. Routing Module
 
-## d. Static routing
+## d. Static routing (Leading developer: Dr. Peiheng Li)
 
-(macroscopic) routing module -> static MOE files as the model based estimates
+(macroscopic) routing module uses the queue-based VDF to compute link volume, travel time and outputs the static MOE in file static_link_performance.csv.
 
-outing module -> static MOE files
 
-static_link_performance is generated VDF based estimates
-
-first stage: static VDF based estimates as initial values for travel time + LR price based modifications 
-  
 ### Fluid queue-based VDF for travel time estimation
 
 
@@ -71,17 +68,10 @@ first stage: static VDF based estimates as initial values for travel time + LR p
 ### Column pool-based traffic assignment
 
 
-## e. Dynamic routing
+## e. Dynamic routing  (Leading developer: Dr. Peiheng Li)
 
-assignment_mode = dta: (macroscopic) routing module -> (mesoscopic) simulation module 
 
-(mesoscopic) simulation module -> dynamic MOE files as simulation based estimates 
-
-dynamic_link_performance is generated from the meso simulation 
-
-second stage: 
-
-for VMS and real time information users, consider additional LR price based modifications in the second stage routing before simulation 
+Based on the first-stage routing that uses static VDF based estimates as initial values for travel time, DLSim can use Lagrangian relaxation-oriented price to modify the generalized cost function to reflect the real time information changes.  
 
 ### Road resource constraint-based price and credit
 
@@ -94,28 +84,21 @@ for VMS and real time information users, consider additional LR price based modi
 
 **Needs for using internally consistent VDF such as fluid queue based VDF**
 
-
-
-
 run iteratively through VDF for estimating travel time for the entire analysis period 
-
---> generate the static link_performance file, 
 
 --> generate VDF based estimated travel time in path_flow.csv
 
 --> generate OD-level VDF based travel time in accessibility.csv
 
-# 3. Traffic flow modelling module 
-
+# 3. Traffic flow modelling module (Leading developer: Dr. Cafer Avci)
+[DTALite traffic flow modeling white paper](https://www.tandfonline.com/doi/full/10.1080/23311916.2014.961345)
 ## f1. Spatial queue
-
 
 ## f2. Kinematic wave
 
 ## f3. Simplified car following
 
 ## f4. Multiresolution moving block
-
 
 
 insider simulator 
@@ -129,11 +112,11 @@ end for
 
 --> generate averaged simulated travel time in path_flow.csv
 
---> genenate the experienced path-level travel time for individual vehicles in agent.csv
+--> generate the experienced path-level travel time for individual vehicles in agent.csv
 
 --> generate the experienced link-level time sequences for individual vehicles in trajectory.csv
 
-# 4. Simulation module
+# 4. Simulation module (Leading developer: Dr. Cafer Avci)
 
 ## g. Traffic mesh net-based mesosopic traffic simulator
 
@@ -145,7 +128,7 @@ mesoscopic process
 
 reduced time-dependent outflow capacity in the queue-based simulation
 
-# 5. Output module:
+# 5. Output module: (Data inventory manager Dr. Xuesong Simon Zhou)
 
 ## h. Static result
 
@@ -167,12 +150,12 @@ reduced time-dependent outflow capacity in the queue-based simulation
 
 # 6. Visualization and data exchange module:
 
-## j. NeXTA
+## j. NeXTA (Leading developer: Dr. Xuesong Simon Zhou)
 reads static and dynamic files
 static MOE is displayed as text through the configuration tool, link volume and speed visualized at time = 0 
 dynamic MOE is displayed through dynamic MOE dialog, link volume, speed and density, visualized at time > 0 during 24-hour horizon
 
-## k. CAV-API
+## k. CAV-API (Leading developer: Dr. Cafer Avci)
 Macroscopic-level data exchanges 
  link-based static signal timing data based cycle time, green time for each analysis period 
  link-based static capacity, perceived travel time for routing through LR prices and credit on entire analysis period 

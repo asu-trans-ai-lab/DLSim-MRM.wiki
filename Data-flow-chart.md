@@ -48,7 +48,7 @@ link.csv
 Signal timing data block has 4 main parameters as cycle time, start and end of green time for each link with movement text id (mvmt_txt_id) n link.csv.
 ** add the signal file picture. 
 
-![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/singal_timing_csv.png)
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/wiki_signal_1.png)
 
 Fig.7: TD_link_state.csv (output of signal timing) 
 

@@ -50,7 +50,7 @@ Signal timing data block has 4 main parameters as cycle time, start and end of g
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/wiki_signal_1.png)
 
-Fig.7: TD_link_state.csv (output of signal timing) 
+Fig.7: link.csv 
 
 # 2. Routing Module
 
@@ -91,13 +91,40 @@ run iteratively through VDF for estimating travel time for the entire analysis p
 --> generate OD-level VDF based travel time in accessibility.csv
 
 # 3. Traffic flow modelling module (Leading developer: Dr. Cafer Avci)
-[DTALite traffic flow modeling white paper](https://www.tandfonline.com/doi/full/10.1080/23311916.2014.961345)
 
-To capture queue formation, spillback, and dissipation through simplified traffic flow models on both meso and microscopic scales, DLSim uses DTALite's computational framework to utilize a minimal set of traffic flow model parameters, such as outflow, inflow capacity, and storage capacity constraints, in its cross-resolution simulation engine, which is illustrated in ![Cross-resolution queue-based simulation engine](https://www.tandfonline.com/doi/full/10.1080/23311916.2014.961345#)
+To get more detail our modeling approach please visit [DTALite traffic flow modeling white paper](https://www.tandfonline.com/doi/full/10.1080/23311916.2014.961345)
 
+To capture queue formation, spillback, and dissipation through simplified traffic flow models on both meso and microscopic scales, DLSim uses DTALite's computational framework to utilize a minimal set of traffic flow model parameters, such as outflow, inflow capacity, and storage capacity constraints, in its cross-resolution simulation engine, which is illustrated in Fig. 8.
+
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/CrossRelation.jpg)
+
+Fig.8: Modeling traffic dynamics
 ## f1. Spatial queue
 
+The most simple queue model implemented in DLSIM is the point queue model. By imposing a
+single outflow capacity constraint on each link, a point queue model aims to capture the effect of
+traffic congestion at major bottlenecks, although it does not take into account the queue spillback
+and the resulting delay due to storage capacity. Using a point queue model in the first few iterations
+and then applying a simplified kinematic wave model in the late assignment process, one can avoid
+unrealistic and unnecessary gridlock in the initial assignment process, and further allow agents to
+learn travel times from previous iterations and switch routes to achieve a smooth and close-to-reality
+traffic pattern.
+
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/PointQueue_1.jpg)
+
+Fig.9: Point queue model
+
+Figure 9 represents a point queue as a vertical queue with a stack of vehicles, where some of the
+vehicles are mapped or “rotated” from the physical link (shaded) to the vertical stack queue.
+The other vehicles on the physical link (not shaded) correspond to the vehicles that move at
+free-flow speed. In this case, the length of the queue segment in this point-queue model is zero and the link has unlimited storage capacity.
+
+The realism of a point queue model can be enhanced by adding spatial storage capacity constraints,
+so that the resulting spatial queue model can capture queue spillbacks. This is accomplished in
+DLSIM using link-specific jam densities, identifying how many vehicles can be stored on a link when
+no traffic is moving. Furthermore, by explicitly using the cumulative arrival and departure curves to
+track kinematic waves, Newell’s flow model provides an effective means to realistically represent
+traffic congestion propagation and capture shockwaves as the result of bottleneck capacities.
 
 ## f2. Kinematic wave
 

@@ -97,6 +97,8 @@ To capture queue formation, spillback, and dissipation through simplified traffi
 
 ## f1. Spatial queue
 
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/PointQueue_1.jpg)
+
 ## f2. Kinematic wave
 
 ## f3. Simplified car following

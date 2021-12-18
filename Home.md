@@ -14,6 +14,12 @@ How-to Guide - Problem oriented
 * [DLSIM-Theory](https://github.com/asu-trans-ai-lab/DLSim/wiki/DLSIM-Theory)
 * [User Guide](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide)
 * [Test data sets](https://github.com/asu-trans-ai-lab/DLSim/wiki/test-data-sets)
+
+* [1. prepare traffic mesh network](https://github.com/asu-trans-ai-lab/DLSim/wiki/network)
+* [2. prepare demand](https://github.com/asu-trans-ai-lab/DLSim/wiki/demand)
+* [3. prepare signal timing](https://github.com/asu-trans-ai-lab/DLSim/wiki/timing)
+* [4. run and visualize results](https://github.com/asu-trans-ai-lab/DLSim/wiki/visualization)
+
 * [Incident and Workzone](https://github.com/asu-trans-ai-lab/DLSim/wiki/workzone)
 * [Traffic-Signal-Timing-Modeling](https://github.com/asu-trans-ai-lab/DLSim/wiki/Traffic-Signal-Timing-Modeling)
 * [Real time information](https://github.com/asu-trans-ai-lab/DLSim/wiki/realtimeinformation)

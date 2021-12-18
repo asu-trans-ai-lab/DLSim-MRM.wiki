@@ -11,3 +11,5 @@ toll facility should have different agent types, to input allowed uses, users ca
 
 flow balance checking for density
 select link analysis using agent dialog.
+
+need to know how to fix the issue, model the use of toll lanes and general purpose lanes correctly 

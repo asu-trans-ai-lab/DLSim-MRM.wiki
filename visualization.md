@@ -1,1 +1,0 @@
-1. check the readiness of trajectory.csv, path_flow.csv, and dynamic_link_performance.csv

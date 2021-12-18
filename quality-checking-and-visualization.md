@@ -1,0 +1,3 @@
+1. check if files trajectory.csv, path_flow.csv, and dynamic_link_performance.csv exist
+2. check the volume consistency from input demand matrix to total volume in accessibility, path flow and trajectory files. 
+3. Focus on major OD pairs.  go to NeXTA, agent dialog -> select....

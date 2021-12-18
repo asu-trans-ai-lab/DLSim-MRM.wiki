@@ -8,3 +8,6 @@ consider different agent types. e.g. sov, toll
 
 toll facility should have different agent types, to input allowed uses, users can use nexta->path selection. 
 [path selection](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/wiki_signal_1.png)
+
+flow balance checking for density
+select link analysis using agent dialog.

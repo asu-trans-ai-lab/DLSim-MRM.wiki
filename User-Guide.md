@@ -16,8 +16,6 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 [1.2 System Architecture 4](#12-System-Architecture)
 
-[1.3. 5 steps of performing traffic analysis using CSV files 6](#13-5-steps-of-performing-traffic-analysis-using-CSV-files)
-
 [2. Getting Started from NeXTA graphical user interface and running DLSIM 7](#2-Getting-Started-from-NeXTA-graphical-user-interface-and-running-DLSIM)
 
 [Step 1: Download and locate the project folder, check CSV network files 7](#Step-1-Download-and-locate-the-project-folder-check-CSV-network-files)
@@ -141,22 +139,6 @@ Table 2. The differences between Static Traffic Assignment and DTA+ space-time s
 |Demand input|OD demand|OD demand or agent based|
 |Output (1): link performance|Static Link performance VOC, volume, delay|Dynamic Link performance Queue, delay at time t|
 |Output (2): path/agent data|Path flow for OD and k-paths, based on path pool based gradient projection methods|Individual agent trajectory with path sequence and time sequence|
-
-## 1.3. 5 steps of performing traffic analysis using CSV files
-
-The specific instruction for the use of NeXTA and DLSIMis as follows:
-
-Step 0: **[Download and locate the project folder]** Download and unzip the release software package from github. Locate DLSIM file folder with node.csv, link csv, demand.csv and settings.csv. Typically, copy DLSIM.exe and NeXTA.exe in the same folder for easy access.
-
-Step 1: **[Check input files in Excel]** Open a file explorer, view or edit input files of node, link and demand csv files, in Excel or any text editor. Review and change the configuration in settings.csv in Excel.
-
-Step 2: **[Visualize and validate network in NeXTA]** Click “NeXTA”—“File”—“Open Traffic Network Project” to choose the node.csv file in your network data set. Check the network connectivity through a simple path calculation by selecting one OD pair.
-
-Step 3: **[Run DLSIM as a Windows console application]** Click on the executable of “DLSIM.exe” from a file explorer or run it from Windows command window, to perform traffic assignment and simulation. The output of this Windows console applications is displayed in screen and log file DLSIM_log.txt.
-
-Step 4: **[Check output files in Excel]** After the completion of DLSIM, users can view the output link performance and agent files in Excel.
-
-Step 5: **[Visualize output files in NeXTA]** For static traffic assignment, NeXTA is able to display view link travel time, speed and volume, as well as path display in the agent dialog. For dynamic assignment and simulation, one can use NeXTA to view time-dependent queue and density.
 
 # Getting Started from NeXTA graphical user interface and running DLSIM
 

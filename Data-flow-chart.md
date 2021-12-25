@@ -134,8 +134,13 @@ spacing.
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/CA_M_Model.jpg)
 
-[Research Report by Carlos F.Daganzo, "In Traffic Flow, Cellular Automata = Kinematic Waves" ](https://escholarship.org/content/qt8ht0z7mk/qt8ht0z7mk_noSplash_d99ed1d3aac94a9d59e314b736bb2da1.pdf)
 Fig. 10: Space-time trajectory and vehicular event list
+
+
+
+[Research Report by Carlos F.Daganzo, "In Traffic Flow, Cellular Automata = Kinematic Waves" ](https://escholarship.org/content/qt8ht0z7mk/qt8ht0z7mk_noSplash_d99ed1d3aac94a9d59e314b736bb2da1.pdf)
+
+[Qu, Y., & Zhou, X. (2017). Large-scale dynamic transportation network simulation: A space-time-event parallel computing approach](https://www.sciencedirect.com/science/article/pii/S0968090X16302510)
 
 ## f3. Simplified car following
 *** pls refer to Cafer's dissertation 

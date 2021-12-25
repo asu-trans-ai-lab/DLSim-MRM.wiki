@@ -128,6 +128,8 @@ traffic congestion propagation and capture shockwaves as the result of bottlenec
 
 ## f2. Kinematic wave
 
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/CA_M_Model.jpg)
+
 ## f3. Simplified car following
 *** pls refer to Cafer's dissertation 
 ## f4. Multiresolution moving block

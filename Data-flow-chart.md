@@ -128,15 +128,18 @@ traffic congestion propagation and capture shockwaves as the result of bottlenec
 
 ## f2. Kinematic wave
 
-We now present an alternative that can be readily modified for non-integer ω, and match under
-this condition the CF(L) and KW(T) predictions with a tolerance comparable with the jam
-spacing.
+In DLSIM, we use cellular-automata CA(M) model where vehicles can move to the
+next discretized cell where if this cell has been empty for ω − 1 intervals (ω: backward wave). Otherwise, vehicles have to wait in their current cell. 
+
+Along this line, we present the conceptual design in Figure 10. 
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/CA_M_Model.jpg)
 
 Fig. 10: Space-time trajectory and vehicular event list
 
+For further information please visit:
 
+[Avci, C. PhD Dissertation. (2018). Dynamic programming-based multi-vehicle longitudinal trajectory optimization](https://tez.yok.gov.tr/UlusalTezMerkezi/tezDetay.jsp?id=9FQirzjEgOWmsMeU23q-HQ&no=y64igUstoh9TegGWtZTEVQ)
 
 [Research Report by Carlos F.Daganzo, "In Traffic Flow, Cellular Automata = Kinematic Waves" ](https://escholarship.org/content/qt8ht0z7mk/qt8ht0z7mk_noSplash_d99ed1d3aac94a9d59e314b736bb2da1.pdf)
 

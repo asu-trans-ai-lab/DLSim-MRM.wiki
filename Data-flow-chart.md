@@ -131,7 +131,7 @@ traffic congestion propagation and capture shockwaves as the result of bottlenec
 In DLSIM, we use cellular-automata CA(M) model where vehicles can move to the
 next discretized cell where if this cell has been empty for ω − 1 intervals (ω: backward wave). Otherwise, vehicles have to wait in their current cell. 
 
-Along this line, we present the conceptual design in Figure 10. 
+Along this line, we present the conceptual design in Figure 10 where green arrow is shortest path arc, blue arrow is possible delayed arc because of backward wave, bottleneck, etc., orange arrow is excessing arc the shortest movement. In cell-based CA(M) approach, we use 7m for each space difference of consecutive cells and 0.25 s for time axis. 
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/CA_M_Model.jpg)
 

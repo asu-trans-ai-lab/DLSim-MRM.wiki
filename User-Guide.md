@@ -1,4 +1,4 @@
-# DLSIM Users Guide
+# DLSIM-MRM Users Guide
 
 Working Document Version 1.0
 
@@ -8,7 +8,7 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 ## Table of Contents
 
-[DLSIM Users Guide](https://github.com/asu-trans-ai-lab/DLSim/wiki/User-Guide)
+[DLSIM-MRM Users Guide](https://github.com/asu-trans-ai-lab/DLSim-MRM/wiki/User-Guide)
 
 [1. Introduction 1](#Introduction)
 
@@ -16,13 +16,13 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 [1.2 System Architecture 4](#12-System-Architecture)
 
-[2. Getting Started from NeXTA graphical user interface and running DLSIM 7](#2-Getting-Started-from-NeXTA-graphical-user-interface-and-running-DLSIM)
+[2. Getting Started from NeXTA graphical user interface and running DLSIM-MRM 7](#2-Getting-Started-from-NeXTA-graphical-user-interface-and-running-DLSIM-MRM)
 
 [Step 1: Download and locate the project folder, check CSV network files 7](#Step-1-Download-and-locate-the-project-folder-check-CSV-network-files)
 
 [Step 2: Visualize and validate network in NeXTA using shortest path finding 8](#Step-2-Visualize-and-validate-network-in-NeXTA-using-shortest-path-finding)
 
-[Step 3. Run DLSIM as a Windows console application from File Explorer 10](#Step-3-Run-DLSIM-as-a-Windows-console-application-from-File-Explorer)
+[Step 3. Run DLSIM-MRM as a Windows console application from File Explorer 10](#Step-3-Run-DLSIM-MRM-as-a-Windows-console-application-from-File-Explorer)
 
 [3. Toy Examples for Computing Static User Equilibrium 11](#3-Toy-Examples-for-Computing-Static-User-Equilibrium)
 
@@ -67,7 +67,7 @@ The advances of STA and DTA are built upon the capabilities of integrated flow a
 
 * The underlying modeling approaches are not transparent (35%)
 
-The development goal of DLSIM aims to provide an integrated open-source package for strategic traffic analysis that includes both static traffic assignment and dynamic traffic simulation to reflect the impact of road capacity constraints. The underlying volume-delay models include BPR functions and its extension of BPR-X. Three traffic stream models, namely, point queue model, spatial queue model and simplified kinematic wave models, are embedded in the mesoscopic simulator to describe queueing behavior at bottlenecks with tight capacity constraints.
+The development goal of DLSIM-MRM aims to provide an integrated open-source package for strategic traffic analysis that includes both static traffic assignment and dynamic traffic simulation to reflect the impact of road capacity constraints. The underlying volume-delay models include BPR functions and its extension of BPR-X. Three traffic stream models, namely, point queue model, spatial queue model and simplified kinematic wave models, are embedded in the mesoscopic simulator to describe queueing behavior at bottlenecks with tight capacity constraints.
 
 1. **Adopting open network standard of GMNS**
    
@@ -79,7 +79,7 @@ The development goal of DLSIM aims to provide an integrated open-source package 
 
 2. **Integrated graphic user interface and analysis package**
 
-   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DLSIM + NeXTA aims to
+   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DLSIM-MRM + NeXTA aims to
 
 * provide an open-source code base to enable transportation researchers and software developers to expand its range of Strategic Traffic Assignment capabilities to various traffic management analysis applications.
 
@@ -95,20 +95,20 @@ The development goal of DLSIM aims to provide an integrated open-source package 
 
 3. **Integrated OD demand estimation through path flow estimator (to be added)**
 
-   The latest software release can be downloaded at our Github website. The source code can be downloaded at https://github.com/asu-trans-ai-lab/DLSIM. Table 1 illustrates the contents of different folders at Github https://github.com/asu-trans-ai-lab/DLSIM.
+   The latest software release can be downloaded at our Github website. The source code can be downloaded at https://github.com/asu-trans-ai-lab/DLSIM-MRM. Table 1 illustrates the contents of different folders at Github https://github.com/asu-trans-ai-lab/DLSIM-MRM.
 
 Table 1. contents of folders at Github.
 
 | Github Folder Name| Contents|
 | --- | --- |
-| Src| source code of DLSIM|
-| test | a simple working dataset for console application DLSIMand visualizer of NeXTA. |
-|Doc|user’s guide and other documentations for DLSIM|
-|Data|sample datasets for DLSIM: 1. two_corridor 2. Braess’s_paradox 3. three_corridor 4. Sious_Falls 5. Chicago_sketch 6. Tempe ASU network|
+| Src| source code of DLSIM-MRM|
+| test | a simple working dataset for console application DLSIM-MRMand visualizer of NeXTA. |
+|Doc|user’s guide and other documentations for DLSIM-MRM|
+|Data|sample datasets for DLSIM-MRM: 1. two_corridor 2. Braess’s_paradox 3. three_corridor 4. Sious_Falls 5. Chicago_sketch 6. Tempe ASU network|
 
 ## 1.2. System Architecture
 
-The software architecture of DLSIM aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
+The software architecture of DLSIM-MRM aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
 
 Figure 1.1 Software System Architecture
 
@@ -122,7 +122,7 @@ The components and different modules in the system are listed as following:
 
 **d. NEXTA:** Visualization Interface Module is able to visualize the network and the output of traffic assignment, including Static Link Performance and Agent Trajectory.
 
-**e. Space-Time Simulation Module** utilizes the path flow output of Traffic Assignment Module to perform Space-Time Simulation, while the underlying traffic flow models in the Space-Time Simulation Module are Point Queue (PQ) and Spatial Queue (SQ). A simplified kinematic wave (KW) model can be also used in an advanced mode, similar to DLSIM.
+**e. Space-Time Simulation Module** utilizes the path flow output of Traffic Assignment Module to perform Space-Time Simulation, while the underlying traffic flow models in the Space-Time Simulation Module are Point Queue (PQ) and Spatial Queue (SQ). A simplified kinematic wave (KW) model can be also used in an advanced mode, similar to DLSIM-MRM.
 
 **f. Capacity Management** aims to manage the static and time-dependent link capacity input for Space-Time Simulation, such as signal timing plans and multi-modal service plans.
 
@@ -140,7 +140,7 @@ Table 2. The differences between Static Traffic Assignment and DTA+ space-time s
 |Output (1): link performance|Static Link performance VOC, volume, delay|Dynamic Link performance Queue, delay at time t|
 |Output (2): path/agent data|Path flow for OD and k-paths, based on path pool based gradient projection methods|Individual agent trajectory with path sequence and time sequence|
 
-# Getting Started from NeXTA graphical user interface and running DLSIM
+# Getting Started from NeXTA graphical user interface and running DLSIM-MRM
 
 ## Step 1: Download and locate the project folder, check CSV network files.
 
@@ -160,7 +160,7 @@ Go the path GIS layer, right click to check and confirm if this path is connecte
 
 Alternatively, one can use a keyboard shortcut of Control+f to specify the origin and destination for the path.
 
-## Step 3. Run DLSIM as a Windows console application from File Explorer
+## Step 3. Run DLSIM-MRM as a Windows console application from File Explorer
 
 The user now can check output files in Excel for the following two files:
 
@@ -168,7 +168,7 @@ link performance.csv
 
 agent.csv
 
-All DLSIM data files are in CSV format. The files for node, link and zone layers have geometric fields for importing from and exporting to GIS software.
+All DLSIM-MRM data files are in CSV format. The files for node, link and zone layers have geometric fields for importing from and exporting to GIS software.
 
 # Toy Examples for Computing Static User Equilibrium
 
@@ -214,9 +214,9 @@ c = link capacity
 
 ## 3.2 Detailed data structure description
 
-Generic network files used for DLSIMinclude files for three layers: physical layer, service layer and demand layer.
+Generic network files used for DLSIM-MRMinclude files for three layers: physical layer, service layer and demand layer.
 
-Table 3.1 File list for DLSIM
+Table 3.1 File list for DLSIM-MRM
 
 |File type | Index: file name| Description |
 | --- | --- | --- |
@@ -233,7 +233,7 @@ Table 3.1 File list for DLSIM
 | Output file|5a: link_performance.csv |Show the performance of each link, including the travel time, volume, and resource balance. |
 | |5b: agent.csv |Show the results of the assignment, including the volume, toll, travel time and distance of each path of each agent, as well as the link sequence and time sequence. |
 
-The related files used in DLSIM are listed below.
+The related files used in DLSIM-MRM are listed below.
 
 **（1）Prepare input data**
 

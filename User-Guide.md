@@ -101,14 +101,14 @@ Table 1. contents of folders at Github.
 
 | Github Folder Name| Contents|
 | --- | --- |
-| Src| source code of DLSIM-MRM|
+| Src| source code of DLSim-MRM|
 | test | a simple working dataset for console application DLSim-MRM and visualizer of NeXTA. |
-|Doc|user’s guide and other documentations for DLSIM-MRM|
+|Doc|user’s guide and other documentations for DLSim-MRM|
 |Data|sample datasets for DLSIM-MRM: 1. two_corridor 2. Braess’s_paradox 3. three_corridor 4. Sious_Falls 5. Chicago_sketch 6. Tempe ASU network|
 
 ## 1.2. System Architecture
 
-The software architecture of DLSIM-MRM aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
+The software architecture of DLSim-MRM aims to integrate many rich modeling and visualization capabilities into an open-source traffic assignment model suitable for practical everyday use within the context of an entire large-scale metropolitan area network. Using a modularized design, the open-source suite of** simulation engine + visualization interface** can also serve future needs by enabling transportation researchers and software developers to continue to build upon and expand its range of capabilities. The **streamlined data flow** from static traffic assignment models can allow state DOTs and regional MPOs to rapidly apply the advanced STA/DTA methodology, and further examine the effectiveness of traffic mobility, reliability and safety improvement strategies, individually and in combination, for a large-scale regional network, a subarea or a corridor.
 
 Figure 1.1 Software System Architecture
 

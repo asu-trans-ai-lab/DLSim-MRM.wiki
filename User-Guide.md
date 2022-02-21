@@ -1,4 +1,4 @@
-# DLSIM-MRM Users Guide
+# DLSim-MRM Users Guide
 
 Working Document Version 1.0
 

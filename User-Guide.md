@@ -8,7 +8,7 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 ## Table of Contents
 
-[DLSIM-MRM Users Guide](https://github.com/asu-trans-ai-lab/DLSim-MRM/wiki/User-Guide)
+[DLSim-MRM Users Guide](https://github.com/asu-trans-ai-lab/DLSim-MRM/wiki/User-Guide)
 
 [1. Introduction 1](#Introduction)
 

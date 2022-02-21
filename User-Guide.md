@@ -140,7 +140,7 @@ Table 2. The differences between Static Traffic Assignment and DTA+ space-time s
 |Output (1): link performance|Static Link performance VOC, volume, delay|Dynamic Link performance Queue, delay at time t|
 |Output (2): path/agent data|Path flow for OD and k-paths, based on path pool based gradient projection methods|Individual agent trajectory with path sequence and time sequence|
 
-# Getting Started from NeXTA graphical user interface and running DLSIM-MRM
+# Getting Started from NeXTA graphical user interface and running DLSim-MRM
 
 ## Step 1: Download and locate the project folder, check CSV network files.
 
@@ -168,7 +168,7 @@ link performance.csv
 
 agent.csv
 
-All DLSIM-MRM data files are in CSV format. The files for node, link and zone layers have geometric fields for importing from and exporting to GIS software.
+All DLSim-MRM data files are in CSV format. The files for node, link and zone layers have geometric fields for importing from and exporting to GIS software.
 
 # Toy Examples for Computing Static User Equilibrium
 

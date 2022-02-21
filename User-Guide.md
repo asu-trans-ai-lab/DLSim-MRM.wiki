@@ -16,13 +16,13 @@ Permission is granted to copy, distribute and/or modify this document under the 
 
 [1.2 System Architecture 4](#12-System-Architecture)
 
-[2. Getting Started from NeXTA graphical user interface and running DLSIM-MRM 7](#2-Getting-Started-from-NeXTA-graphical-user-interface-and-running-DLSIM-MRM)
+[2. Getting Started from NeXTA graphical user interface and running DLSim-MRM 7](#2-Getting-Started-from-NeXTA-graphical-user-interface-and-running-DLSIM-MRM)
 
 [Step 1: Download and locate the project folder, check CSV network files 7](#Step-1-Download-and-locate-the-project-folder-check-CSV-network-files)
 
 [Step 2: Visualize and validate network in NeXTA using shortest path finding 8](#Step-2-Visualize-and-validate-network-in-NeXTA-using-shortest-path-finding)
 
-[Step 3. Run DLSIM-MRM as a Windows console application from File Explorer 10](#Step-3-Run-DLSIM-MRM-as-a-Windows-console-application-from-File-Explorer)
+[Step 3. Run DLSim-MRM as a Windows console application from File Explorer 10](#Step-3-Run-DLSim-MRM-as-a-Windows-console-application-from-File-Explorer)
 
 [3. Toy Examples for Computing Static User Equilibrium 11](#3-Toy-Examples-for-Computing-Static-User-Equilibrium)
 
@@ -79,7 +79,7 @@ The development goal of DLSIM-MRM aims to provide an integrated open-source pack
 
 2. **Integrated graphic user interface and analysis package**
 
-   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DLSIM-MRM + NeXTA aims to
+   NeXTA (Network eXplorer for Traffic Analysis) is another open-source graphic user interface (GUI) for transportation network analysis, while the lower-case “e” stands for education with broader impacts. With both open-source traffic assignment/simulation engine (as a simple Windows console application) and graphic user interface, the software suite of DLSim-MRM + NeXTA aims to
 
 * provide an open-source code base to enable transportation researchers and software developers to expand its range of Strategic Traffic Assignment capabilities to various traffic management analysis applications.
 
@@ -102,7 +102,7 @@ Table 1. contents of folders at Github.
 | Github Folder Name| Contents|
 | --- | --- |
 | Src| source code of DLSIM-MRM|
-| test | a simple working dataset for console application DLSIM-MRMand visualizer of NeXTA. |
+| test | a simple working dataset for console application DLSim-MRM and visualizer of NeXTA. |
 |Doc|user’s guide and other documentations for DLSIM-MRM|
 |Data|sample datasets for DLSIM-MRM: 1. two_corridor 2. Braess’s_paradox 3. three_corridor 4. Sious_Falls 5. Chicago_sketch 6. Tempe ASU network|
 
@@ -114,7 +114,7 @@ Figure 1.1 Software System Architecture
 
 The components and different modules in the system are listed as following:
 
-**a. Network Data** includes two essential files, node.csv and link.csv for the macroccopic network representation.
+**a. Network Data** includes two essential files, node.csv and link.csv for the macroscopic network representation.
 
 **b. OD Demand Meta Database** includes the setting.csv as the configuration file that describes information such as agent type, demand period, demand file list, which help users to represent the OD demand information for different user types at specific demand periods.
 
@@ -214,7 +214,7 @@ c = link capacity
 
 ## 3.2 Detailed data structure description
 
-Generic network files used for DLSIM-MRMinclude files for three layers: physical layer, service layer and demand layer.
+Generic network files used for DLSim-MRM include files for three layers: physical layer, service layer and demand layer.
 
 Table 3.1 File list for DLSIM-MRM
 

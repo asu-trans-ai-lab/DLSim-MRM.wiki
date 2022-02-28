@@ -1,6 +1,6 @@
 # Data flow of DLSim
 
-![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_Data_Flow_Chart.jpeg)
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_FlowChart_v2.jpg)
 
 Fig.1: Flow chart of DLSim
 

@@ -1,14 +1,14 @@
-# Data flow of DLSim
+# Data flow of DLSim-MRM
 
 ![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_FlowChart_v2.jpg)
 
-Fig.1: Flow chart of DLSim
+Fig.1: Flow chart of DLSim-MRM
 
-DLSim consists of 5 main modules as follows:
+DLSim-MRM consists of 5 main modules as follows:
 
 # 1. Input data module
 
-DLSim uses different types of input data depends on desired simulation type which include static or static+dynamic. If users want to use only static mode which include user equilibrium assignment mode, they should present the files in the blocks **a** and **b**.
+DLSim-MRM uses different types of input data depends on desired simulation type which include static or static+dynamic. If users want to use only static mode which include user equilibrium assignment mode, they should present the files in the blocks **a** and **b**.
 
  [GMNS data specification](https://github.com/zephyr-data-specs/GMNS)
 ## a. Network data

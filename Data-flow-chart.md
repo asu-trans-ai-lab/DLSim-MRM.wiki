@@ -4,7 +4,7 @@
 
 Fig.1: Flow chart of DLSim
 
-DLSim consists of 6 main modules as follows:
+DLSim consists of 5 main modules as follows:
 
 # 1. Input data module
 

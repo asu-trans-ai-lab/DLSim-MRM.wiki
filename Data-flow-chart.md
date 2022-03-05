@@ -1,6 +1,6 @@
 # Data flow of DLSim-MRM
 
-![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_FlowChart_v2.jpg)
+![alt text](https://github.com/asu-trans-ai-lab/DLSim/blob/main/media/DLSIM_FlowChart_v5.jpg)
 
 Fig.1: Flow chart of DLSim-MRM
 
